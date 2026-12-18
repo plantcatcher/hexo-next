@@ -1,0 +1,2091 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>2026年6月阅读积累</title>
+    <url>/2026/06/11/2026%E5%B9%B46%E6%9C%88%E9%98%85%E8%AF%BB%E7%A7%AF%E7%B4%AF/</url>
+    <content><![CDATA[<p>【2026-6-11】</p>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/R2qY1GsjPFiNEzCOPuNziA">每天4小时月入10万美金：Tim Denning证明了系统比勤奋重要10倍</a></li>
+</ul>
+<blockquote>
+<p>这篇公众号很有价值，首先对我的启发就是，内容创作不要仅停留在吸引用户阅读上，而要想得更深入几层。这篇文章之后可以反复阅读。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/3djTTU67e1xlHEr-M36NNQ">Google把洪水预测开源了！这事儿跟你的关系比你想象的大得多</a></li>
+</ul>
+<blockquote>
+<p>我以为是地理可视化的呈现方式，但其实是R语言出图表。还行，至少能知道多一些地理信息。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/_Ty6nAQ1b9O8__E-nk4hvQ">Google 洪水预测系统解析：水文模型、淹没模型与国内落地方式</a></li>
+</ul>
+<blockquote>
+<p>这篇文章是上一篇的续集。跟我理解的一样，Google开源了水文模型，但是淹没模型并没有开源。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/0kcOfqmVqOjnTmDOoT6v7A">零基础复刻 gpt-image-2 同款 3D大屏！QGIS+Blender 鼓浪屿三维地形制作全流程</a></li>
+</ul>
+<blockquote>
+<p>有种AI时代坚持手搓的美，我保持观望态度吧。Demo很好看，但目前还没有下定决心投入精力研究。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/wX1rSF-2mABwQCiL2gaglw">哈萨比斯最新震撼发言：AI 奇点将至，人类财富逻辑将彻底颠覆</a></li>
+</ul>
+<blockquote>
+<p>我要多刷哈萨比斯的访谈了，顺便练练英语。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/3JF8sfSfk1ZRH0ObMmHmVg">2026年最安静的风口：靠一个 .md 文件，做睡后收入</a></li>
+</ul>
+<blockquote>
+<p>就是告诉你skill是个风口，可以投入到skill开发上。但对我而言，一直没将skill作为创业选择之一，先观望吧。</p>
+</blockquote>
+<ul>
+<li><a href="https://www.indiehackers.com/"><font color=red>【创业者社区】Indie Hackers: Work Together to Build Profitable Online Businesses</font></a></li>
+</ul>
+<blockquote>
+<p>里面有很多创业者分享他们的文章，搭配 X、reddit 来进行创业经验积累，应该很有帮助</p>
+</blockquote>
+<ul>
+<li><a href="https://www.loot-drop.io/"><font color=red>【创业者墓地】Loot Drop | 1100+ Failed Startup Case Studies &amp; Ideas to Steal</font></a></li>
+</ul>
+<blockquote>
+<p>和上面这个网站一样，有很多值得借鉴的经验教训。</p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/e6BaeMvUK-XvIfsx6aJaWQ">一人公司月入5万的秘密：把“信息垃圾”卖到一千块</a></li>
+</ul>
+<blockquote>
+<p><strong>其实今天就可以思考这个方案的可行性。</strong></p>
+</blockquote>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/dDMFdlDQ6xfuMUaLJ651wg">如何24小时吃透任何知识？</a></li>
+</ul>
+<blockquote>
+<p>方法值得一试：1.问清楚来龙去脉（定位坐标）；2.与熟悉的三个知识点关联（关系绑定）；3.应用场景（内化并知道如何使用，什么时候使用）。</p>
+</blockquote>
+<hr>
+<p>今天读这么些，收获很多。而且自我感觉还不错，希望能坚持下去。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>OpenClaw太火爆，我必须也试试</title>
+    <url>/2026/03/06/OpenClaw%E5%A4%AA%E7%81%AB%E7%88%86%EF%BC%8C%E6%88%91%E5%BF%85%E9%A1%BB%E4%B9%9F%E8%AF%95%E8%AF%95/</url>
+    <content><![CDATA[<h2 id="OpenClaw"><a href="#OpenClaw" class="headerlink" title="OpenClaw"></a>OpenClaw</h2><p>最终，没抵挡住诱惑，我买了腾讯云服务器，部署了一只小龙虾。</p>
+<span id="more"></span>
+
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-06-image-20260306210407956.png" alt="腾讯云服务器"></p>
+<p>后来发现，其实不一定需要用云服务器、旧电脑，用旧手机就可以。我有好几个旧手机呢，可以部署好几只小龙虾了。</p>
+<h2 id="心得体会"><a href="#心得体会" class="headerlink" title="心得体会"></a>心得体会</h2><p>尝试下来，发现最拮据的是token，聊了没几句token哗啦啦的流。免费送的额度很快就要用完了。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-06-image-20260306210954513.png" alt="大模型"></p>
+<p>我接入的是飞书，群里说飞书的API有次数限制，由于我用的比较少，所以还没遇到这样的情况。我目前下一步计划，就是将手机上也部署一只小龙虾。甚至考虑过是否本地部署一个蒸馏过的Qwen3.5大模型，但目前还没有精力折腾，等之后再试试吧。</p>
+<h2 id="线下活动"><a href="#线下活动" class="headerlink" title="线下活动"></a>线下活动</h2><p>深圳有很多openclaw的线下活动，已经报名明天的【OpenClaw大龙虾全球Meetup·深圳站】，期待明天。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>openclaw</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>AGI时代前夕，预测未来的模样？</title>
+    <url>/2026/03/05/AGI%E6%97%B6%E4%BB%A3%E5%89%8D%E5%A4%95%EF%BC%8C%E9%A2%84%E6%B5%8B%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%A8%A1%E6%A0%B7%EF%BC%9F/</url>
+    <content><![CDATA[<hr>
+<p>当openclaw活动席卷全球，我再luma上看到世界各地每天都有很多小龙虾的活动，似乎大家都很FOMO。但回顾过去科技的发展，我认为未来一定是”化繁为简“的。所以哪怕现在很多新技术你不明白，倒也不用恐慌。</p>
+<span id="more"></span>
+
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-03-05-2026-03-05-20260305221420976.png" style="zoom:50%;" />
+
+<p>从DOS系统，到简易的操作界面；从MCP、skills、agent、vibecoding，到现在的小龙虾，我自认为肯定没有到终点。小龙虾的操作何止是复杂，简直是反人类。我感觉没必要FOMO，没必要过度焦虑，因为很大概率你花时间、精力学的技能，过几个月就又迭代了。</p>
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-03-05-2026-03-05-20260305220901987.png" style="zoom:50%;" />
+
+<p>当我知道waytoAGI训练营时，是第四期vibe coding进程快结束的时候。但是往前看前面的第一期、第二期、第三期、第四期，我错过了就真损失了什么吗？并没有，我反倒清醒自己保存了精力，保存了时间。站在2026年初，我甚至会认为n8n是什么玩意儿？我不知道这个技能完全不影响。</p>
+<p>现在第五期还在规划中，可能下周开课，我报名了，但是我并不是带着FOMO的状态，而是平和的认为可以了解了解。</p>
+<p>正确的思维方式是什么？是利用AI辅助我提升效率，让AI为我所用，而不是盲目追求新鲜玩意儿，唯恐落伍。技术肯定是会往简单方向走的，vibe coding只是一个中间态，当开发网站、app不再困难，技术得到平权，似乎可以预见将来APP的没落，又或者是平民化的泛滥？总而言之，在app上赚钱的上个十年的思维模式，似乎不管用了。那么未来究竟会怎么样？我看不清。</p>
+]]></content>
+      <categories>
+        <category>社会思考</category>
+      </categories>
+      <tags>
+        <tag>社会思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>AI时代如何把握时代脉搏？</title>
+    <url>/2026/04/29/AI%E6%97%B6%E4%BB%A3%E5%A6%82%E4%BD%95%E6%8A%8A%E6%8F%A1%E6%97%B6%E4%BB%A3%E8%84%89%E6%90%8F%EF%BC%9F/</url>
+    <content><![CDATA[<p>AI时代，只要你学得够慢，你就不用学。因为各个大厂、AI本身会不断进步，我们不需要掌握在这个巨变中的一个小变量，我们需要的是掌握大方向，看懂<strong>真正的未来</strong>。</p>
+<p>所以，我认为去掌握宏观方向才是主要的。放弃成为工厂的螺丝钉，去成为统筹全局的产品经理，才能把握住AI时代的脉搏。因此，我的学习方向，应该从小领域转为宏观研究（但经济学，仍需要进行微观研究）。——谁能更准确的预言未来，并去践行，才有机会脱颖而出。</p>
+<p>在这个前提下，我需要阅读的书籍是类似于凯文·凯利《必然》这种，需要听的访谈是Sam Altman、Elon Musk等大佬的。此外，我还需要输出，因此目前计划在小红书上更新自己阅读、观看访谈等内容后的感悟、总结。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Pitch社区空中茶话会：从0到千万，聊聊Etsy出单这件事</title>
+    <url>/2026/03/12/Pitch%E7%A4%BE%E5%8C%BA%E7%A9%BA%E4%B8%AD%E8%8C%B6%E8%AF%9D%E4%BC%9A%EF%BC%9A%E4%BB%8E0%E5%88%B0%E5%8D%83%E4%B8%87%EF%BC%8C%E8%81%8A%E8%81%8AEtsy%E5%87%BA%E5%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/</url>
+    <content><![CDATA[<blockquote>
+<p>直播时间：2026-03-12 20:00</p>
+<p>直播平台：腾讯会议</p>
+</blockquote>
+<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>这个老哥，他首先条件就比一般人好。因为他很早就去美国生活了，以及创业过很多次（酒吧等），所以对我个人而言参考性并不大。更多的是学习电商的经验。所以这篇文章重点是总结电商的心得体会。</p>
+<span id="more"></span>
+
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312200810071.png" alt="image-20260312200810071"  />
+
+<p>电商如果不知道如何起步，一开始都是从跟卖开始的。即模仿已经经过市场验证、并且市场较大的品类来进行售卖。另外，关于产品背景介绍，完全可以自己虚构一个故事，虚构仓库，把故事说好就行。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312201642308.png" alt="image-20260312201642308"></p>
+<h2 id="Etsy平台介绍"><a href="#Etsy平台介绍" class="headerlink" title="Etsy平台介绍"></a>Etsy平台介绍</h2><p>ROAS &#x3D;  Return on Advertising Spend（广告支出回报率），衡量的是每单位广告支出所产生的直接收入。</p>
+<blockquote>
+<p>ROAS &#x3D; （由广告产生的总收入 &#x2F; 广告总支出）</p>
+</blockquote>
+<p>演讲者尝试了很多平台，所以我该多试试几个平台，把能踩的坑都踩一遍。跨境展会我经常去，很有效。下图是美国电商的交易量，最大是亚马逊。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-13-image-20260312203210866.png" alt="image-20260312203210866"></p>
+<p>说到Etsy，很多人并不知道这是什么平台，主讲人对这平台进行了介绍。所以我知道Etsy的门槛很高，需要有外国账户才能注册开店铺。<em>（就我而言，要么拉一个外国朋友合伙干，要么自己先拿到香港身份再做）</em></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-13-image-20260312203313513.png" alt="image-20260312203313513"></p>
+<p>下面这张图是etsy买家的用户画像。偏向于美国高净值女性用户。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312203649012.png" alt="image-20260312203649012"></p>
+<h2 id="穿越周期的节日"><a href="#穿越周期的节日" class="headerlink" title="穿越周期的节日"></a>穿越周期的节日</h2><p>不要盲目追节日，例如国庆节、万圣节、中秋节等。周年纪念日、生日，这两个节日是穿越时间周期的，重点关注这两个节日。关于定制化产品，其优点是富有人文气息、且客单价高。选品推荐：定制封面的笔记本、定制日历灯…<em>（我是偏向于地理的内容，恰好主讲人后面有提到）</em></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312205709792.png"></p>
+<h2 id="选品"><a href="#选品" class="headerlink" title="选品"></a>选品</h2><p>先说说etsy的选品的方法：由于平台原因，不能卖1688，但可以有下面其它三个方法来选品。（而我是做小红书的，因此完全可以1688卖货）</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312205948432.png" alt="image-20260312205948432"></p>
+<h2 id="POD按需印刷"><a href="#POD按需印刷" class="headerlink" title="POD按需印刷"></a>POD按需印刷</h2><p>解释一下什么叫定制化产品，这里说的是POD。我感觉很符合我的喜好以及定位，地理产品完全可以做这个POD产品。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210019799.png"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210144589.png"></p>
+<p>下面开始展示和地理相关的，可以是和约会、出生地址、旅游的地方。因为生日、周年纪念日是穿越周期的，因此这些类目将会一直有市场。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210724289.png" alt="image-20260312210724289"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210742423.png"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210821478.png"></p>
+<h2 id="结合AI提效"><a href="#结合AI提效" class="headerlink" title="结合AI提效"></a>结合AI提效</h2><p>如何利用AI来进行设计：chatgpt出内容，nano出效果图。这是开店中关于产品介绍、产品设计相关的内容，可以AI辅助实现。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312210947035.png" alt="image-20260312210947035"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211050819.png"></p>
+<h2 id="团队问题"><a href="#团队问题" class="headerlink" title="团队问题"></a>团队问题</h2><p>关于团队的困难，下面有一些方法：</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211231717.png" alt="image-20260312211231717"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211322036.png" alt="image-20260312211322036"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211439915.png" alt="image-20260312211439915"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211553960.png"></p>
+<h2 id="Etsy平台答疑"><a href="#Etsy平台答疑" class="headerlink" title="Etsy平台答疑"></a>Etsy平台答疑</h2><p>下面是关于Etsy平台的一些解析，看看自己适合做什么平台的内容。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312211957551.png" alt="image-20260312211957551"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312212208229.png" alt="image-20260312212208229"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312212237621.png" alt="image-20260312212237621"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-12-image-20260312212342525.png" alt="image-20260312212342525"></p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>学再多，得行动起来，这是我需要克服（拖延症、完美主义）并且持续改进的地方。</p>
+]]></content>
+      <categories>
+        <category>pitch</category>
+      </categories>
+      <tags>
+        <tag>pitch</tag>
+        <tag>etsy</tag>
+        <tag>茶话会</tag>
+        <tag>线上</tag>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>OpenClaw训练营</title>
+    <url>/2026/03/11/OpenClaw%E8%AE%AD%E7%BB%83%E8%90%A5/</url>
+    <content><![CDATA[<p>这篇文章，是将WaytoAGI的第五期课程：OpenClaw的笔记，学习并整理好。整篇文章就是一整期内容，因此该文章会不断进行更新。</p>
+<p>目录：</p>
+<p>第一课： OpenClaw初见小龙虾（2026-03-11）</p>
+<p>第二课：小龙虾云端部署+技能初始化（2026-03-13）</p>
+<p>第三课：OpenClaw创建多维表格 （2026-03-15）</p>
+<p>第四课：小红书自动化运营（2026-03-17）</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="第一课：-OpenClaw初见小龙虾"><a href="#第一课：-OpenClaw初见小龙虾" class="headerlink" title="第一课： OpenClaw初见小龙虾"></a>第一课： OpenClaw初见小龙虾</h2><blockquote>
+<p>直播时间：2026-3-11 20:00</p>
+<p>直播平台：飞书</p>
+<p>直播主题：<a href="https://waytoagi.feishu.cn/minutes/obcndie8r4z6726gw2j78zuw">OpenClaw初见小龙虾</a></p>
+</blockquote>
+<hr>
+<h3 id="直播笔记："><a href="#直播笔记：" class="headerlink" title="直播笔记："></a>直播笔记：</h3><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-11-image-20260311202631645.png" alt="image-20260311202631645"  />
+
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-03-11-image-20260311204351738.png" alt="image-20260311204351738"  />
+
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-11-image-20260311205407108.png" alt="image-20260311205407108"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-11-image-20260311205710275.png" alt="image-20260311205710275"></p>
+<p>其实，当下openclaw缺少的就是落地场景。每个月花几十块钱，就为了每天收听早报，太大材小用了。</p>
+<p>ClawHub官网：<a href="https://clawhub.ai/skills?sort=downloads">ClawHub</a></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-11-image-20260311215509519.png" alt="image-20260311215509519"></p>
+<ul>
+<li>skill只装值得信任的，因为已经有一些恶意skill进入了应用市场。</li>
+</ul>
+<hr>
+<h2 id="第二课：小龙虾云端部署-技能初始化"><a href="#第二课：小龙虾云端部署-技能初始化" class="headerlink" title="第二课：小龙虾云端部署+技能初始化"></a>第二课：小龙虾云端部署+技能初始化</h2><blockquote>
+<p>直播时间：2026-3-13 20:00</p>
+<p>直播平台：飞书</p>
+<p>直播主题：<a href="https://waytoagi.feishu.cn/minutes/obcnevazl3l8z8955w9gk64v">小龙虾云端部署+技能初始化</a></p>
+</blockquote>
+<hr>
+<h2 id="第四课：小红书自动化运营"><a href="#第四课：小红书自动化运营" class="headerlink" title="第四课：小红书自动化运营"></a>第四课：小红书自动化运营</h2><blockquote>
+<p>这一课我没有看直播课，而是选择的录播。原因是我觉得信息量太低，录播开倍速能提升效率。而拖延症让我迟迟没有打开，2026-4-6补上。</p>
+</blockquote>
+<p>作为一人公司的CEO，首先应该是自己先把流程跑通，然后再琢磨如何将部分工作丢给小龙虾。一味的将任务丢给AI是有问题的。</p>
+]]></content>
+      <categories>
+        <category>WaytoAGI</category>
+      </categories>
+      <tags>
+        <tag>openclaw</tag>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+        <tag>线上活动</tag>
+        <tag>waytoagi</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Pitch社区空中茶话会：银发经济商机拆解，养老养护、退休俱乐部</title>
+    <url>/2026/03/26/Pitch%E7%A4%BE%E5%8C%BA%E7%A9%BA%E4%B8%AD%E8%8C%B6%E8%AF%9D%E4%BC%9A%EF%BC%9A%E9%93%B6%E5%8F%91%E7%BB%8F%E6%B5%8E%E5%95%86%E6%9C%BA%E6%8B%86%E8%A7%A3%EF%BC%8C%E5%85%BB%E8%80%81%E5%85%BB%E6%8A%A4%E3%80%81%E9%80%80%E4%BC%91%E4%BF%B1%E4%B9%90%E9%83%A8/</url>
+    <content><![CDATA[<blockquote>
+<p>直播时间：2026-03-26 20:00</p>
+<p>直播平台：腾讯会议</p>
+</blockquote>
+<p>初步了解银发经济，但对我而言门槛很高，只能是先了解了解。</p>
+]]></content>
+      <categories>
+        <category>pitch</category>
+      </categories>
+      <tags>
+        <tag>pitch</tag>
+        <tag>茶话会</tag>
+        <tag>线上</tag>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《MilionDollarWeekend》笔记</title>
+    <url>/2026/04/19/%E3%80%8AMilionDollarWeekend%E3%80%8B%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>这是我拼多多买的一本英文书（中文版的太贵了，英文版只要10块），当天到，当天开始看。目前已经发现这本书干货内容很多，书不从商业知识、技巧出发来赚到百万美元，而是通过改变一个人自身（包括思维、行动、心态、性格等）。</p>
+<p>我刚看到开头，书中说很多创业者之所以失败其实就是两个原因——两个fear:</p>
+<blockquote>
+<ol>
+<li>Fear to starting</li>
+<li>Fear of asking</li>
+</ol>
+</blockquote>
+<p>这两点直接戳中的我的weekness，这正是我需要做出改变的。针对第一条，我不需要做足准备再开始，不需要找朋友来克服自己内心的insecurities，做最小尝试。第二条，则是需要多问、多去表达自己的需求。——我不希望自己对这本书依旧是看过就算，不求甚解。我需要借着这本书来改变自己的思维。</p>
+<p>我看了不少商业书籍，为什么就是做不到成功创业？而有些人根本没看过书，却能初创公司就风生水起？我意识到，是性格、思维、心态。我之前学的都是“外挂”，是财商、经济学、产品、营销、商业模式……这些都是工具、方法、认知。</p>
+<blockquote>
+<p><strong>没有这些，创业很容易踩坑；但光有这些，我依然动不起来。</strong></p>
+</blockquote>
+<p>真正卡住我的，是“内部系统”。即怕被拒绝、怕丢脸、想太多做太少、容易内耗、不敢开口要结果、不敢定价不敢收钱、总觉得自己还没准备好。我渐渐明白——<strong>赚大钱的人，认知不一定比我深，但行动力和脸皮一定比我厚。</strong></p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>SuccessJournal</title>
+    <url>/2026/03/24/SuccessJournal/</url>
+    <content><![CDATA[<p>这里是因为阅读《小狗钱钱》，而做的一个记录。记录每日成果<span id="more"></span></p>
+<hr>
+<h2 id="2026-03-30-周一"><a href="#2026-03-30-周一" class="headerlink" title="2026-03-30 周一"></a>2026-03-30 周一</h2><ol>
+<li>坚持每天阅读3h+，内容涵盖商业、文学等；</li>
+<li>昨晚发布的公众号文章“山东海平面模拟上升50米”，当前阅读量破2W，可喜可贺；</li>
+<li></li>
+</ol>
+<h2 id="2026-03-28-周六"><a href="#2026-03-28-周六" class="headerlink" title="2026-03-28 周六"></a>2026-03-28 周六</h2><ol>
+<li>线下面试TED的志愿者，通过面试，收到第二轮笔试通知；</li>
+<li>参加一人公司+AI的跨境出海内部活动。</li>
+</ol>
+<h2 id="2026-03-26-周四"><a href="#2026-03-26-周四" class="headerlink" title="2026-03-26 周四"></a>2026-03-26 周四</h2><ol>
+<li>参加pitch线上活动，关于银发经济。初步了解这个人群的经济；</li>
+</ol>
+<h2 id="2026-03-25-周三"><a href="#2026-03-25-周三" class="headerlink" title="2026-03-25 周三"></a>2026-03-25 周三</h2><ol>
+<li>阅读《消失的13级台阶》END；《小狗钱钱》END；开启一本新书《百万富翁快车道》，30万字预计3天看完；</li>
+<li>阅读一篇Pitch文章，是关于跟用户提问的四个步骤，我还和AI讨论深化了一下。</li>
+</ol>
+<h2 id="2026-03-24-周二"><a href="#2026-03-24-周二" class="headerlink" title="2026-03-24 周二"></a>2026-03-24 周二</h2><ol>
+<li>阅读《小狗钱钱》<em>（博多·舍费尔）</em>，我很开心能打开这本书，因为里面的告诉我如何发现商机，正好弥补现实世界中对Cash Flow游戏“机会”卡片的缺失；《长期主义》<em>（杰夫·贝索斯）</em>，每天随机阅读一篇文章；《世界经济通史》<em>（马马克斯·韦伯）</em>，结合AI总结，能大致了解内容。</li>
+<li>今天开始这个<strong>Success Journal</strong>的记录；</li>
+<li>开始尝试在公众号中插入商品，赚取佣金。</li>
+</ol>
+<h2 id="2026-03-23-周一"><a href="#2026-03-23-周一" class="headerlink" title="2026-03-23 周一"></a>2026-03-23 周一</h2><ol>
+<li>公众号开启一个新系列：机场盘点；</li>
+<li>阅读《一人公司生存手册》；</li>
+<li>下载常春藤学霸的YouTube视频，用于获取学习灵感；</li>
+<li>坚持更新3篇博客、写1篇公众号、制作一个短视频。</li>
+</ol>
+]]></content>
+      <categories>
+        <category>SuccessJournal</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《奥尔特曼传》</title>
+    <url>/2026/03/20/%E3%80%8A%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E4%BC%A0%E3%80%8B/</url>
+    <content><![CDATA[<blockquote>
+<p>开始时间：2026-03-18</p>
+<p>结束时间：2026-03-19</p>
+<p>地点：深圳龙岗区出租屋内、阳台上</p>
+</blockquote>
+<p>这本书买回来有一段时间了，但一直放在书堆的最底下。后来有两天时间状态不好，不知道阅读什么书，随手一翻看到这本书，然后大晚上就开始看。本来计划三天看完，没想到两天就看完了。整体来说，这本书质量很好，收获颇丰。<span id="more"></span></p>
+<hr>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-samaltman2.jpg" alt="samaltman2"></p>
+<p>我买的是盗版书，因为便宜。接下来我将整理书中对我受影响的句子，并进行思考。</p>
+<ul>
+<li><em>“生命的伟大之处，不在于知识而在于行动”。</em>（所以我目前通过阅读汲取知识，目的是为了更好的行动，行动是终极目的）。</li>
+<li>单靠一群富有理想的科学家并不足以成就伟业，资本主义才是整合资源的最佳方式。</li>
+<li>计算机在执行任务上变得极其高效，人类则在思考上变得更加精深。</li>
+<li>尽量花时间与那些在自己领域里是世界顶尖或者极具潜力的人相处。最终，你会达到你与之相处时间最多的人的平均水平。（这点我需要重点关注）。</li>
+<li>奥特曼的公司，建造了大学风格的餐厅、自助酒吧、厨房、午休室以及一个图书馆。（我以后的公司也可以参考这个装潢）。</li>
+<li>领投是出钱最多、背书、定价、主导流程、承担最大风险；跟投是跟着领投，投入小部分钱，少做尽调、少操心、风险较分散。</li>
+<li>山姆·奥特曼的父亲，教给他的重要一课是：“你要想方设法帮助别人——即使你认为自己没有时间，也要尽力而为。”</li>
+<li><strong>关键词：“万物摩尔定律”和“全民基本收入”。</strong>（这两个关键词很振奋人心，未来很令人期待）</li>
+</ul>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-samaltman.jpg" alt="samaltman"></p>
+<hr>
+<p><strong>个人感悟：</strong></p>
+<p>我之后的产品还有办公室地点，可以用科幻作品中的名字来命名，或者数码宝贝、神奇宝贝这些宠物命名。</p>
+<hr>
+<p><strong>待读书单：</strong></p>
+<ul>
+<li><input disabled="" type="checkbox"> 德米斯·哈萨比斯的传记（我已经关注有一阵子了）</li>
+<li><input disabled="" type="checkbox"> 奥本海默传</li>
+<li><input disabled="" type="checkbox"> 地理学与生活</li>
+<li><input disabled="" type="checkbox"> 被讨厌的勇气</li>
+<li><input disabled="" type="checkbox"> 有限与无限的游戏</li>
+<li><input disabled="" type="checkbox"> 黑客与画家</li>
+</ul>
+]]></content>
+      <categories>
+        <category>学习记录</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+        <tag>学习记录</tag>
+        <tag>阅读</tag>
+        <tag>ChatGPT</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《黄仁勋：英伟达之芯》</title>
+    <url>/2026/03/24/%E3%80%8A%E9%BB%84%E4%BB%81%E5%8B%8B%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B9%8B%E8%8A%AF%E3%80%8B/</url>
+    <content><![CDATA[<blockquote>
+<p>开始时间：2026-03-20</p>
+<p>结束时间：2026-03-22</p>
+<p>地点：深圳龙岗区出租屋内、阳台上</p>
+</blockquote>
+<p>当天到货，当天开始阅读。本来计划三天看完，想不到两天就搞定了。之前读书笔记的做法，只是单纯的将书籍中受到启发的文字记录下来，加上几句自己的思考。最近跟AI复盘我的读书习惯，它建议我可以加上一部分“<strong>认知改变总结</strong>”。<span id="more"></span></p>
+<hr>
+<h1 id="内容摘要"><a href="#内容摘要" class="headerlink" title="内容摘要"></a>内容摘要</h1><ol>
+<li>黄仁勋创办英伟达时30岁，我还有机会。</li>
+<li>黄仁勋每天都会做100个俯卧撑。</li>
+<li>商业不过是另一个工程问题。</li>
+<li>黄仁勋为了创办初创公司，他深入学习了如何研究市场、供应链、竞争态势、技术及产品匹配度等内容。</li>
+<li><strong>他通过阅读所有能找到的每一本商业书籍来提升自我</strong>。（这点我可以学习）</li>
+<li>在发表后的两年内，平托的论文仅被引用15次，神经网络这一领域备受冷落，就像三叶虫化石一样无人问津。（所以我也应该坚持下去）</li>
+<li>人工智能不会对我们玩零和游戏感兴趣，因为这个宇宙中还有太多其他事情可以做。人天生具有竞争性，比如，我们是具有领地意识的动物，守护领地是我们与生俱来的本能，但人工智能，他如果足够智能的话，他会把目光放到地球之外，而不会去和我们掠夺什么。</li>
+</ol>
+<hr>
+<h1 id="认知总结"><a href="#认知总结" class="headerlink" title="认知总结"></a>认知总结</h1><ol>
+<li><p>旧的认知打破：以前我以为人工智能会和人类产生资源上的竞争；</p>
+</li>
+<li><p>新认知建立：现在我认为AI并不care人类的领地、资源，它会从太空中索取，不会在乎地球这点三瓜两枣；</p>
+</li>
+<li><p>核心收获：</p>
+<blockquote>
+<p>1)坚持做对的事，哪怕不被人理解；</p>
+<p>2）通过阅读来提升自我这条路是对的；</p>
+<p>3)对人工智能预测的改观，所以我思考的角度改为如何让AI为我所用；</p>
+</blockquote>
+</li>
+<li><p>可执行行动：讲阅读时间延长，每天5小时起步；</p>
+</li>
+<li><p>长期影响：我能更有底气的阅读、坚持输出地理内容，因为我认为这会给我带来很高的复利效应。</p>
+</li>
+</ol>
+]]></content>
+      <categories>
+        <category>学习记录</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+        <tag>学习记录</tag>
+        <tag>阅读</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《阅后即焚：SnapChat传》</title>
+    <url>/2026/03/16/%E3%80%8A%E9%98%85%E5%90%8E%E5%8D%B3%E7%84%9A%EF%BC%9ASnapChat%E4%BC%A0%E3%80%8B/</url>
+    <content><![CDATA[<blockquote>
+<p>开始时间：2026-03-04</p>
+<p>结束时间：2026-03-10</p>
+<p>地点：深圳龙岗区出租屋内、阳台上</p>
+</blockquote>
+<p>这本书我是从拼多多购入了，正版，花了18块左右。由于阅读的科技传记大多发生在硅谷，因此在阅读《Facebook》、《孵化推特》等书籍时候，已经对故事有了些了解，因此并没有太多新鲜感。但阅读这类书籍的一个收获，是通过了解主人公的创业史，给自己打打鸡血。而我写读后感，是为了让自己能重新翻看这本书，温故而知新。<em>（我之后每读完一本书，计划放上两天再写读后感）</em></p>
+<span id="more"></span>
+
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-16-IMG_20260304_180122.jpg" alt="snapchat"></p>
+<ul>
+<li><p>SnapChat的创始人埃文，是1990年出生的。在斯坦福大学没毕业就实现了财务自由。他为什么能这么厉害？不得不说，他家庭条件让他能在很小的时候就进行商业思考这点是很重要的。(<em>对我而言，我只能是通过后期刻意练习来进行商业思维锻炼了</em>) ——<em>P140</em></p>
+</li>
+<li><p>埃文从幼儿园到高中，一直就读于十字路艺术与科学学校，这是一所十分重视数学和历史教育的学校，并且在人类发展这门学科投入大量时间。<strong><font color=red>这门学科是教学生如何变得成熟、宽容以及充满信心</font></strong>。<em>(教育能塑造一个人，我目前也是只能给自己安排这种人文课程来弥补不足。另外，也让我意识到我能通过自我教育成为任何模样)</em></p>
+</li>
+<li><p>有人曾给埃文一个对他未来的发展相当有益的建议：<font color=red>留意在排队后清理现场的人</font>。在每个人都很疲惫的时候，谁会留下来帮你的才是你真正的朋友。</p>
+</li>
+<li><p>埃文参加了斯坦福大学的MBA课程，直接受教于硅谷超级明星，进一步激发了他的创业欲望。<em>（而我目前只能通过阅读硅谷创业书籍、硅谷商业访谈来学习）</em></p>
+</li>
+<li><p><strong>大学里总有一种力量存在，人们在不断地创造和开发新事物。</strong></p>
+</li>
+<li><p>闲谈产生创意。</p>
+</li>
+<li><p>埃文参加过一个名为“当硅谷遇到华尔街”的研讨班，参加者都是志趣相投的高年级学生，对创业和风险资本充满兴趣。<em>（我也要多参加活动和研讨班）</em></p>
+</li>
+<li><p>风险投资协议，需要仔细阅读每一条内容，不然代价会很高昂。</p>
+</li>
+<li><p>手机市场&gt;电脑，且短视频&gt;视频&gt;图文。</p>
+</li>
+<li><p>赢得人们的关注是非常有价值的，只要你赢得人们的关注——无论他们是在你的实体店还是数字世界——你就能赚到钱。</p>
+</li>
+<li><p>作为在好莱坞长大的富家子弟，埃文知道什么时候该尽情享乐，什么时候该专注工作。<em>（可能是体验过才学会取舍吧）</em></p>
+</li>
+<li><p>并购和融资谈判经常是同时进行的，因为这两者的流程并没有太大区别。</p>
+</li>
+<li><p>在过去的一个世纪里，尽管媒体的形式发生了重大变化，但总体来看花在广告上的钱基本上是固定的。因此在广告业，创收的唯一方式就是抢占其他人的市场份额。</p>
+</li>
+<li><p>读者花在手机和应用上的时间越来越多，而花在网站上的时间则越来越少。移动平台是一个比桌面平台更大更好的市场。<em>（手机平台是主流，而作为自媒体应该多发内容）</em></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-16-IMG_20260308_013100.jpg" alt="snapchat"></p>
+</li>
+</ul>
+<hr>
+<p>学习计划：</p>
+<ul>
+<li><input disabled="" type="checkbox"> 学习撰写商业计划书</li>
+<li><input disabled="" type="checkbox"> 阅读《从0到1》</li>
+<li><input disabled="" type="checkbox"> 阅读《孙子兵法》（书中的主人公也看）</li>
+<li><input disabled="" type="checkbox"> 阅读《从优秀到卓越》</li>
+</ul>
+]]></content>
+      <categories>
+        <category>学习记录</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+        <tag>学习记录</tag>
+        <tag>阅读</tag>
+        <tag>snapchat</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>【线下活动】2026智能硬件出海聚会</title>
+    <url>/2026/03/20/%E3%80%90%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8%E3%80%912026%E6%99%BA%E8%83%BD%E7%A1%AC%E4%BB%B6%E5%87%BA%E6%B5%B7%E8%81%9A%E4%BC%9A/</url>
+    <content><![CDATA[<p>这天参加的活动位于深圳前海，然后这个店之前我来过，但是参加的另一场活动。本次活动吸引我的是“<strong>智能硬件</strong>”和“<strong>出海</strong>”这两个关键词。说是14:00开始，但硬是往后拖了几十分钟。</p>
+<p>这篇博客，不打算记录流水账，我会挑选值得说的内容简单说说。</p>
+<span id="more"></span>
+
+<hr>
+<h1 id="AI硬件趋势"><a href="#AI硬件趋势" class="headerlink" title="AI硬件趋势"></a>AI硬件趋势</h1><p>首先是AI硬件的发展趋势。他一共举例了三种趋势，但我觉得太乱而且很多内容是重叠的。我个人将AI硬件的趋势描述为：</p>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> 底层模型：单一功能的端侧大模型为主，与云端模型仅保留基础控制功能。</li>
+<li><input checked="" disabled="" type="checkbox"> 产品形态：无场景的AI硬件淘汰（纯聊天音响）；垂直专用硬件成为主流（AI翻译机、降噪耳机、录音笔、宠物监护等）。</li>
+<li><input checked="" disabled="" type="checkbox"> 场景落地：家庭场景的智能硬件；健康场景的监测、主动干预；工作场景的刚需、高频痛点（效率工具）</li>
+</ul>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-IMG_20260319_150912.jpg" alt="AI硬件"></p>
+<p>而作为创业者，切入点是：不做全能，做垂直、细分赛道的冠军。生态上要保证和别的平台互联互通（开放协议+跨设备协同）。</p>
+<h1 id="众筹平台"><a href="#众筹平台" class="headerlink" title="众筹平台"></a>众筹平台</h1><p>这个领域是我以前没考虑过的。众筹在整个产品商业化SOP中的位置，大致是测试市场阶段，能通过众筹平台看到用户对哪些产品感兴趣，并且能起到融资的作用，为规模化做准备。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-IMG_20260319_152437.jpg" alt="众筹"></p>
+<p>常见的众筹平台有这么几个，我之后可以提前调研一下。但我应该不会去众筹，因为自认为技术不到位。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-IMG_20260319_151353.jpg" alt="众筹平台"></p>
+<h1 id="PayPal、香港公司、社媒用户画像"><a href="#PayPal、香港公司、社媒用户画像" class="headerlink" title="PayPal、香港公司、社媒用户画像"></a>PayPal、香港公司、社媒用户画像</h1><p>剩下别的内容，是活动的品牌赞助方PayPal的宣传介绍、香港开公司一站式服务的平台、以及关于海外各个社交媒体的用户画像。这几个内容目前不是我应该考虑的，在此不过多赘述。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-20-IMG_20260319_145213.jpg" alt="社交媒体"></p>
+<h1 id="最后说说"><a href="#最后说说" class="headerlink" title="最后说说"></a>最后说说</h1><p>活动结束有一个圆桌对话，我们这些嘉宾分成几个小组共同讨论，这算是我第一次对外说出我的商业计划。我发现大家都已经有产品、有公司了，而我的产品还只是雏形。以及大家都好优秀，英语很好、海外有公司、能力很强，相比之下我有点自惭形秽。但我也想明白了，我目前只是一个刚入行的小白，啥事不懂，我参加这些活动就是奔着学习去的。</p>
+<p>活动结束后和昆士兰大学留学的朋友通了个电话，互相交流“病情”（各自的焦虑与未来的想法）。由于是在地铁内，离开时发现超时因此多交了15块，引以为戒（千万别在地铁内打电话太久，或者等人时间太长）。</p>
+]]></content>
+      <categories>
+        <category>线下活动</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>线下活动</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>《小狗钱钱》</title>
+    <url>/2026/03/25/%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B/</url>
+    <content><![CDATA[<blockquote>
+<p>开始时间：2026-03-20</p>
+<p>结束时间：2026-03-22</p>
+<p>地点：深圳龙岗区出租屋内、阳台上</p>
+</blockquote>
+<p>这本书很快就看完了，我还买了一套给弟弟，希望他能培养商业思维。我个人呢，还是决定通过写博客的形式，来巩固书中的知识。写摘要不是这么重要，因为书就在我旁边，有遗忘的直接翻书就行，没必要看失去了上下文的“金句”。所以，文章还得靠自己回忆、融会贯通。<span id="more"></span></p>
+<hr>
+<h1 id="内容回忆"><a href="#内容回忆" class="headerlink" title="内容回忆"></a>内容回忆</h1><p>首先，最重要的，是纠正对金钱的认知。不要对金钱产生恐惧、不要对商业游戏偏见。——我在《富爸爸》系列中已经纠偏了，而且已经明确不能做一个打工仔。我是要往B和I象限走的人。</p>
+<p>书中，小狗对小女孩的日常建议是，每天看梦想相册和写成功日记。我知道这是对的，因此也在模仿中。小女孩的伙伴，一个小男生，他给我的启发是可以每天花30分钟思考：我有什么能力，以及我能用其帮助别人做什么；每天花30分钟思考赚钱的点子，甚至可以花一个下午的时间区思考。</p>
+<p>剩下的就是零零散散的建议，包括在做一件事之前，不要评判，先做。</p>
+<hr>
+<h1 id="认知总结"><a href="#认知总结" class="headerlink" title="认知总结"></a>认知总结</h1><ol>
+<li>学到了新的方法：通过梦想相册+成功日记，来明确方向和培养自信；</li>
+<li>对过去行为的纠偏：从阅读为主、思考为辅，转变为乐意花30分钟、甚至于一整个下午去思考商机。</li>
+</ol>
+]]></content>
+      <categories>
+        <category>学习记录</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>3月</tag>
+        <tag>学习记录</tag>
+        <tag>阅读</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>【线下活动】一人公司+AI做跨境电商</title>
+    <url>/2026/03/30/%E3%80%90%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8%E3%80%91%E4%B8%80%E4%BA%BA%E5%85%AC%E5%8F%B8-AI%E5%81%9A%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86/</url>
+    <content><![CDATA[<p>活动在前海的一个深港青年创业基地，环境还行，就行有点偏。由于上午刚结束TED志愿者的面试，因此我提早到了活动现场，在附近711休息了半小时。活动本身还不错，但是说实在的和一人公司、AI没啥关系。<span id="more"></span></p>
+<hr>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-04-03-IMG_20260328_114501.jpg" alt="IMG_20260328_114501"></p>
+<p>这就是活动场地，我下周计划是去参观深圳各个区的OPC社区，查了一下现在这个并不是。环境不错，但是没多少人，商业也偏弱，所以并不是我的首选办公场地。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-04-03-IMG_20260328_114708.jpg" alt="IMG_20260328_114708"></p>
+<p>回到活动本身，这是pitch创业社区的闭门活动，我网上、线下都参加了很多活动。不得不说深圳的电商、跨境电商人才很多。但听下来，感觉赚的并没有想象中多，刚起步一个月几千美金，但考虑到两到三个人，投入一个月的时间成本，这样一算并没有多赚钱。</p>
+<blockquote>
+<p>财富 &#x3D; 利润率 +资产</p>
+</blockquote>
+<p>利润率来自于产品单价利润X规模，这种从1688一件代发的形式，能否形成规模化？受限于工厂（不可控因素），我感觉短期做不大。唯一让我感兴趣的还是POD定制印刷服务，似乎大有可为。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-04-03-IMG_20260328_125548.jpg" alt="IMG_20260328_125548"></p>
+<p>当前晚上，收到TED发来的笔试通知，可喜可贺。</p>
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-04-03-Screenshot_2026-03-29-02-04-17-077_com.tencent.androidqqmail-edit.jpg" alt="Screenshot_2026-03-29-02-04-17-077_com.tencent.androidqqmail-edit" style="zoom:50%;" />]]></content>
+      <categories>
+        <category>线下活动</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>线下活动</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>人这一生，需要很多榜样</title>
+    <url>/2026/08/05/%E4%BA%BA%E8%BF%99%E4%B8%80%E7%94%9F%EF%BC%8C%E9%9C%80%E8%A6%81%E5%BE%88%E5%A4%9A%E6%A6%9C%E6%A0%B7/</url>
+    <content><![CDATA[<p>我忽然又想到，人这一生需要很多榜样，而且光有榜样还不行，还需要时刻朝着他们努力。</p>
+<p>要说我的榜样有哪些？创业上有马斯克。其它方面的榜样一时半会儿我还没想起来。我在想，为什么我没有动力、没有目标、没有激情，很大可能是缺少榜样。人还是需要奋斗的。所谓做自己，其实就是按照前十几年的经历被动刻画出的模子继续生活，而奋斗，是塑造更好的自己。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从“教育自己”到“输出自己”</title>
+    <url>/2026/10/06/%E4%BB%8E%E2%80%9C%E6%95%99%E8%82%B2%E8%87%AA%E5%B7%B1%E2%80%9D%E5%88%B0%E2%80%9C%E8%BE%93%E5%87%BA%E8%87%AA%E5%B7%B1%E2%80%9D/</url>
+    <content><![CDATA[<p>其实，说白了就是从“输入”转向“输出”为主。</p>
+<p>过去我写博客、写读后感，均是接着这种名号敦促自己如何学习，告诉自己之后该执行什么样的计划（依旧输入为主）。没错，每一次反思，都是为了让自己更好的输入。我感觉我这是思维惯性了，因为过去我没有能力改变所处的环境，甚至是换一个环境的能力都没有，因此我只能采用田忌赛马和复利的手段。也就是用性价比最高的方案，坚持做下去。过去是阅读、是观影，现在是大量参加活动、大量学习商业资讯。这样对吗？对，但是我顶多是一个木材仓库的管理员。可我的目标是要将这些原木拿去雕刻、拿去拼接成为一个产品的。所以我要转型，从输入转向输出。</p>
+<p>但也不是一下子将精力就转向输出，而是三七分。30%依旧是、看商业访谈、参加活动；70%是内容产出、产品调研和开发。</p>
+<hr>
+<p>不能空谈，所以现在开始思考我的商业构想。</p>
+<p>首先是【星球小捕手】这个IP，涵盖了公众号、小红书、YouTube等，从文字、到图文、到视频的内容制作。另外，planetgis.cn这个网站用于沉淀认知。关于主网站本身，我进行了几次转型，第一次是从单纯的子域名门户网站，转向于知识库；第二次是将以博客为主的知识库，新增“资料下载”模块（为我的公众号每天带来10个关注用户）；第三次是新增了【互动地图】模块，是将地理资料进行有效利用的方式，宣传网站本身。现在网站日活有80左右，我没想到还有什么新的增长点，所以可能还是先将“资料下载”模块的内容进行丰富，争取这个模块能每天给我带来100个公众号的订阅。至于互动地图，不是很有起色，或者说我觉得它很难留下用户，顶多是为网站增加SEO，等可开发的互动地图类型到头了，我就只能是等着它自生自灭了。</p>
+<p>——我发现，这样对产品、对服务本身进行笔记、思考，才是真正有效的手段。上面的内容，已经算是能记录我当下对网站本身的看法了，哪怕之后会有新的思考感悟和新的行为，上面的内容也算是留痕了，能很好的记录下我的思考和转型。</p>
+<hr>
+<p>网站现在的流量是不如手机端的。但手机端目前也是过了高速增长期，到了稳定期甚至是很后期了，AI Agent再发展几年，可能智能眼镜和脑机接口才是下一个增长口。但是，就像公众号的尾期我进场，依旧能喝口汤一样，手机端还有我赚钱的机会。至于小程序，我首选微信小程序（但重心还是app）。</p>
+<p>我现在app的产品研发流程还没跑通，没有接入付费和广告，没有跑通上架这一环。网站倒是没啥，虽然用户注册和谷歌广告还没接入，但是用于测试市场、引流而言，已经绰绰有余了。</p>
+<p>我现在其实有两大选择，一个是产品研发、一个是内容创作。我知道产品研发的增长、收益上限高，未来肯定是主力；内容创作虽然也有长尾效应，也能做大做强，但不是一个“一劳永逸”的活，不像网站、app，开发完之后，不需要频繁的更新也能获得稳定的用户。内容创作是一个持续的事情，很考验人性，我研究了不少自媒体创作者，他们的盈利模式中，内容变现（以广告为例）并不是唯一盈利渠道，他们会积极探索例如周边产品、卖课卖教程等方式来盈利，无论是 Dankoe 还是 MR.beat 。说白了，内容创作，提供的是一个稳定的流量增长入口，为的是将个人、将IP曝光出去，让更多人知道你；接下来，才是用流量来做高附加值的产品和服务。也就是打造一个“系统”。</p>
+<p>这么说来，两边我都需要做。内容创作我目前还是处于小卡拉米，产品也是各种demo而已。我当然可以选择all in内容创作赛道，但是AI平权下，互联网这种轻资产的产品研发处于最后的风口期，我希望能趁着窗口没关闭，赶紧做出一些东西给自己会回血。反倒是内容创作，在AI的冲击下，收到了很大的影响。我判断，IP是最后的出路，要么打造一个虚拟的但印象深刻的形象（类似于蜜雪冰城的雪王、各种AI人物），要么是以真人出镜为主、原声演绎为辅的个人IP。剩下的，无论是各种信息的二道贩子、还是非头部的知识类，均很容易被取代。至于娱乐化的赛道，一片红海。大家会凑热闹，但是雁过拔毛，无法沉淀用户。</p>
+<hr>
+<p>我知道发现需求、解决痛点的重要性，但是确实没必要自己去发现挖掘新的市场。我完全可以copy现有的爆款产品。</p>
+<hr>
+<p>所以，我目前正让自己养成刷reddit和X、quora的习惯，我要看看海外用户喜欢什么，然后开发针对海外用户的产品。另外，我觉得互联网上，印度这个市场是很庞大的，国人大流量是在局域网里，而全球互联网而言，印度庞大的人口基数下，无论是内容创作而言讨论印度话题，还是开发互联网产品瞄准印度市场，我觉得都是有盼头的。</p>
+<p>今天先说这么多。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从虚无缥缈的孵化营，回到实实在在的自媒体？</title>
+    <url>/2026/07/03/%E4%BB%8E%E8%99%9A%E6%97%A0%E7%BC%A5%E7%BC%88%E7%9A%84%E5%AD%B5%E5%8C%96%E8%90%A5%EF%BC%8C%E5%9B%9E%E5%88%B0%E5%AE%9E%E5%AE%9E%E5%9C%A8%E5%9C%A8%E7%9A%84%E8%87%AA%E5%AA%92%E4%BD%93%EF%BC%9F/</url>
+    <content><![CDATA[<p>其实目前的状态还是不太行。无论是输入（阅读、财经学习），还是输出（自媒体创作、AIGC、AI产品开发、写博客），均是毫无进展的状态。与之相比，是身边的小伙伴，要么在实验室稳步前进，要么是已经申请了MBA，要么是隔三岔五会见圈内人，而我依旧看不清前路。</p>
+<p>当下最容易恢复的行动，是阅读。我可以将一整天时间都用在阅读财经、商业、硅谷文章上。我很好奇，现在我失去的是什么？是动力吗？我对自身的怀疑丝毫未减，参加活动虽然增加了我的见世面，却未对我的行为、能力本身产生多大的促进作用。</p>
+<p>现在是凌晨一点，创业未半，生活混乱。我甚至找不到乐趣所在，我失去的不仅是时间，还有对生活、对艺术的热爱和好奇。或许是因为我受到身边的小伙伴影响太多？不清楚，总之毫无长进。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从需求出发，去分析市场与产品开发</title>
+    <url>/2026/07/08/%E4%BB%8E%E9%9C%80%E6%B1%82%E5%87%BA%E5%8F%91%EF%BC%8C%E5%8E%BB%E5%88%86%E6%9E%90%E5%B8%82%E5%9C%BA%E4%B8%8E%E4%BA%A7%E5%93%81%E5%BC%80%E5%8F%91/</url>
+    <content><![CDATA[<p>需求不会因为科技发展而发生剧烈变化。具体而言，虽然AI Agent出现后，网站、软件可能不再是主流场域，但是它们所解决的需求和痛点还是在的，只不过是转移了。因此，站在需求和痛点的视角出发，其实并不在乎产品是以什么样的形态出现，只要能解决问题就行。况且，在我分析下，短期内网站、软件还将会占据很大的市场，结合vibe coding这个技术平权的工具，我完全有机会大杀四方。</p>
+<p>刚才，一个创业的小伙伴Aris给我发来她开发的一个网站，是针对AI创业者的兼职平台，能够发布需求or接单。我联想到，当用户增加可能会发布很多有意思的内容，像一个大型的人类观察室。我的脑子忽然开始思考，把握人性，我能做很多有意思的产品。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-08-image-20260708012905778.png" alt="公众号"></p>
+<p>恰好我的公众号又步入正轨了，每天都有50块的收入。因此完全可以尝试更多可能性，无论是发布各种视频测试市场、开发各种有意思的产品去吸引用户，只要我去掉浪费时间的各种行为，专注在学习、阅读、输出、开发上，总能在深圳创出一片天地的。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从空想派往实战派的转变</title>
+    <url>/2026/07/06/%E4%BB%8E%E7%A9%BA%E6%83%B3%E6%B4%BE%E5%BE%80%E5%AE%9E%E6%88%98%E6%B4%BE%E7%9A%84%E8%BD%AC%E5%8F%98/</url>
+    <content><![CDATA[<p>花了5天时间，读完了《黑客与画家》这本书，里面关于 书呆子 和 如何创造财富 的章节很有帮助。这段时间也做了一些别的尝试，特别是公众号项目又重新启动了，每天有几十块的收入，状态好了不少。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-06-image-20260706173513938.png" alt="黑客与画家"></p>
+<p>目前一个很大的改善是，我不再陷入一种盲目学习的虚假泡沫之中，不再为了学习而学习，而是能从实用角度去学习一些东西。即所谓的学徒状态，边学边用。有些目前用不到的知识技能，也可以当作为未来作储备，但不是一座座孤岛，而是能串起来的网络。另外，重新下载了百词斩，重新开始正儿八经提升英语能力，也是自我感觉得到提升的一个方面吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>体验VisonPro后，谈谈未来的世界</title>
+    <url>/2026/05/06/%E4%BD%93%E9%AA%8CVisonPro%E5%90%8E%EF%BC%8C%E8%B0%88%E8%B0%88%E6%9C%AA%E6%9D%A5%E7%9A%84%E4%B8%96%E7%95%8C/</url>
+    <content><![CDATA[<p>昨天，跟黑客松的小伙伴一块去香港体验了Apple Vison Pro，在此想谈谈对未来世界的看法。</p>
+<hr>
+<p>首先，AVP作为一款2023年出来的产品，这几年其实并没有什么新的升级，无论是在硬件还是软件层面。手机的更新换代不用提，哪怕是电动车的升级速度也远超于AR、VR、XR行业。所以我对当下的判断是，这个行业仍在探索期。</p>
+<p>AVP里的三维呈现方式有三种：一种的信息本身是二维，放到一个虚拟的三维空间中；一种是通过算法把信息转换为三维；一种是带交互的三维互动软件（当下教育类居多）。是否值得投入精力去开发三维应用？或许可以试试，但我仍在犹豫。</p>
+<p>这次一块去香港的小伙伴，曾经参加过创业营，有不少实战经验。她对乔布斯、苹果公司是很认可的，且对马斯克也是很佩服的。我的想法跟她差不多。沟通下来，有很多点是相同的，很开心能朋友这些志同道合的小伙伴。</p>
+<p>深圳的一个优势，是不缺优秀的人，和大量优质的活动。因此，我在深圳挺好。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>你只需要把正确的事情重复1000次</title>
+    <url>/2026/08/08/%E4%BD%A0%E5%8F%AA%E9%9C%80%E8%A6%81%E6%8A%8A%E6%AD%A3%E7%A1%AE%E7%9A%84%E4%BA%8B%E6%83%85%E9%87%8D%E5%A4%8D1000%E6%AC%A1/</url>
+    <content><![CDATA[<p>我忽然意识到，要想成功有一个很简单的方法：<strong>找到正确的事情，然后把这件事重复1000次即可</strong>。</p>
+<p>先说说公众号，当我证明公众号能挣钱，剩下的只是不断重复正确的操作即可。当然，这个过程你还可以不断完善、优化、精进流程，将效率提升，或者将ROI提升。但是，当你发现了这件事存在上限，存在瓶颈，而这个上限并不能很好的满足你，那么可以考虑换另一个更高上限的事情了。 </p>
+<p>这个可以迁移到哪儿呢？可以迁移到任何事。例如，学习英语、练习口语。你只需要先尝试1000种学习方法，从中找到最适合你（即所谓“正确”）的方法后，剩下的就是重复1000次，不断优化精进。你能确保一直做正确的事情，就一定能感受到复利的伟大。</p>
+<p>还有什么例子？健身。找到你喜欢的方式，能给你带来兴奋的感觉的方式，然后不断重复。期间你可以摸索如何达到心流状态，总之目的是确保自己能持续获得正反馈、上瘾。</p>
+<hr>
+<p>所以，我要对任何事想清楚当前所在的位置。是处于探索、寻找正确方法的阶段，还是已经找到正确方法，开始不断重复、打磨阶段。这很显然对应着学习的两个阶段——即输入和输出。或者说，<strong>有效的输入</strong>与<strong>刻意练习的输出</strong>。OK，我似乎能对世界宣布，我参悟了这个真谛了，我从纸面上的认知这件事转变成了内心认可这件事了。我打破了“知易行难”的魔咒，因为我解决了“行难”的阻碍——即内心的不认可。</p>
+<hr>
+<p>好的，现在我们来反思过去失败的原因。其一是在探索期，还没有找到正确的事情，没掌握找到正确事情的方法，所以更像无头苍蝇乱窜，最终是耗尽了精力和耐心，失败告终。另外一个原因，偶然瞎猫撞上死耗子，找到了正确的路径，但是并没有在这条路上换更好的轮胎，换更好的发动机，最终在低速的前进中，慢慢消磨掉动力。</p>
+<p>所以，我要警惕的是什么呢？探索期，保持冷静，不要被挫折打到，确保找到正确的道路。步入正轨前进期，是最迷人的，因为你不需要过于努力，就能收获很大的回报。我读过《心流》，因此我知道要一直在舒适圈边界上精进，这样的进步最大。</p>
+<p>当你知道自己为什么能成功，就不会夸大，或者看不起其成就。只有那些本身是靠着运气获得的成功，会造成个人的不自信，时而狂妄自大，时而自我怀疑、自我否定。</p>
+<hr>
+<p>为什么，这么简单的道理，我在各种书上读过无数遍，却没有将其纳入我“认为正确”的观念中。不过还好，我现在认识到了。欢迎光临，我成功的法则。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>从高考查分的视频集合看国内应试教育</title>
+    <url>/2026/06/27/%E4%BB%8E%E9%AB%98%E8%80%83%E6%9F%A5%E5%88%86%E7%9A%84%E8%A7%86%E9%A2%91%E9%9B%86%E5%90%88%E7%9C%8B%E5%9B%BD%E5%86%85%E5%BA%94%E8%AF%95%E6%95%99%E8%82%B2/</url>
+    <content><![CDATA[<p>在B站开始刷到高考查分的人生百态，我是带着焦虑且拧巴的心态坚持看下去的。加上看到一些专科和985的对比，让我对国内应试教育体制又开始进行思考了。</p>
+<p>我不想论应试教育对错与否，我认为不同的社会、环境需要不同的筛选的标准。我只是想就我个人而言，我需要当下的许多精力、自我安慰去弥补过去教育对我心理造成的“创伤”与应激反应。哪怕我现在生活并不坏，但是那些关于教育的不和谐、难堪的一幕幕还是会影响当下的自我判断，且久久无法释怀。</p>
+<p>实话说，我的青春时代并不值得回忆。不幸的人用一生去治愈童年（青春）。青春伤痛文学？不，我的记忆碎片套不上任何一部青春文学。随着年龄的增长，我以为我能放下那些不堪的记忆，但每当出现关于judge，关于等级、关于集体的类似情况出现，我总会在某一刻下意识用那个敏感、脆弱、无助、迷茫的青少年的视角看着周遭。——PS:这是不是能写出一个挺好的剧本？</p>
+<p>在社会中，我渐渐发现存在别的评价体系，它并不以成绩论成败，也不以集体主义为荣。而我目前处在一种混乱的评价体系之中，摸不清规则，找不到合适的努力方向。我的性格，是小镇做题家，有很强的冲劲，甚至可以说是野心。我横冲直撞，尝试了很多种不同的生活方式，但并没有找到稳定且自在的状态。我很羡慕那些打小内核稳定的人，我很有幸遇到几个，而且他们很早就脱离了常规的应试教育的体系。Nina、Jennie、James…我相信他们未来肯定成就斐然。</p>
+<p>待会儿我会跟昆士兰大学的一个小伙伴通电话，让她帮我梳理一下思绪。</p>
+<hr>
+<p>我常常会通过大量阅读、观影、四处旅行、参加各种活动，采用量变产生质变的想法去执行。说到底，没有任何章法而言，却意外有效，能唬住挺多人的。我的自我认知，却将自己称作“纸老虎”，没有多少能力。当“紧急不重要”或者“紧急且重要”的事情出现，我本能会逃避、拖延、自我贬低，那种不配德感会出现，非常影响正常生活。怎么解决呢？想不明白。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>你能学会任何东西的二八定律</title>
+    <url>/2026/05/24/%E4%BD%A0%E8%83%BD%E5%AD%A6%E4%BC%9A%E4%BB%BB%E4%BD%95%E4%B8%9C%E8%A5%BF%E7%9A%84%E4%BA%8C%E5%85%AB%E5%AE%9A%E5%BE%8B/</url>
+    <content><![CDATA[<p>我是相信二八定律的，所以我认为任何领域，投入不算太多的时间，例如几百个上千个小时，你就能掌握这个领域80%的知识。在认可这个前提下，需要注意的就是如何确立目标，认识规则、实践以及不断精进。</p>
+<hr>
+<p>那么，我当前需要学会什么呢？学会商业领域大伙认可的能力，具体将这种能力拆开，例如承担责任、诚信等，然后不断践行培养这类能力，即可达到目标。这种方法也可以用到任何领域，需要提前培养的基础能力就是：洞察任何领域人群所认可能力的能力，以及将问题拆开逐个击破的能力、通过正反馈精进能力的能力。所谓任何领域则可以是：语言学习（英语）、拍电影、生活品质、穿搭、艺术鉴赏、谈恋爱。</p>
+<p>把人生当成一个地球online游戏，任何领域都是一个副本，掌握每个支线的规则，通过不断试错，最终是要将游戏打通关——唯一要时刻提醒自己的是：人生最宝贵的是时间和注意力。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>你究竟想过什么样的人生？</title>
+    <url>/2026/05/25/%E4%BD%A0%E7%A9%B6%E7%AB%9F%E6%83%B3%E8%BF%87%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E4%BA%BA%E7%94%9F%EF%BC%9F/</url>
+    <content><![CDATA[<p>一个MINI黑客松，认识了一些有意思的人，聊了一些有意思的话题，但当让我做选择是否入驻？我的回答是NO。</p>
+<hr>
+<p>我究竟想过什么样的人生呢？什么样的社区理念才是我认可的呢？参加这么些活动，让我慢慢培养了团队协作的能力，知道了商业世界，初探了领导力与协调力的好处，以及增加了一些敏锐度和顿感力。</p>
+<p>我将目前能让我工作、商业顺利的能力，全都归到外部能力，这些能力都是能培养的。而让我生活顺利的，是自我和解的能力，是向内的能力，这是我需要更加注重的。</p>
+<p>所以，当然我要花费精力和时间去练习外部能力，但是我仍需要空闲来思考、发呆，去认识自己。——实话说，我的自我评价、自我配得感还是太低了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>你把你的未来交给谁？书籍、活动、人脉，还是自己？</title>
+    <url>/2026/07/19/%E4%BD%A0%E6%8A%8A%E4%BD%A0%E7%9A%84%E6%9C%AA%E6%9D%A5%E4%BA%A4%E7%BB%99%E8%B0%81%EF%BC%9F%E4%B9%A6%E7%B1%8D%E3%80%81%E6%B4%BB%E5%8A%A8%E3%80%81%E4%BA%BA%E8%84%89%EF%BC%8C%E8%BF%98%E6%98%AF%E8%87%AA%E5%B7%B1%EF%BC%9F/</url>
+    <content><![CDATA[<p>参加完第一届AI恐怖片黑客松，感慨现在大家真有才，真有活力，真青春。回到出租屋，将地理科普文章copy到知乎、博客后，我就躺在床上刷手机、短视频了——都是一些不进脑子的东西。 然后听播客准备睡觉，忽然“垂死病中惊坐起”，意识到一个点：<strong>我应该将自己的未来交给谁？</strong></p>
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-07-19-image-20260719044137078.png" alt="黑客松" style="zoom:80%;" />
+
+<p>不废话的说，当然是交给自己了。但，我回顾自己这段时间，发现自己迷茫时，却寄希望于大量的阅读、大量的信息输入、频繁的参加活动——我当时期望的是什么？是希望量变引发质变，是灵光乍现，是顿悟。但说实在的，太虚无缥缈了。</p>
+<p>真正对自己负责，是将时间花在思考上。不一定看的越多，知道的越多，就能更好的解决问题。解决问题的能力，是不靠那些的。哪怕不论解决问题，我当下的生活的转变，靠的不是那些“重要不紧急”的日常积累，而是“重要且紧急”的执行力。遇到问题，解决问题；发现不足、弥补不足；了解优势，发挥优势。这才是正确的方式。</p>
+<p>所以，与其花时间去大量输入可能对现在毫无帮助的信息，不如让自己头脑冷静下来，踏踏实实思考下一步怎么走。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>关于地理自媒体内容再创作</title>
+    <url>/2026/03/22/%E5%85%B3%E4%BA%8E%E5%9C%B0%E7%90%86%E8%87%AA%E5%AA%92%E4%BD%93%E5%86%85%E5%AE%B9%E5%86%8D%E5%88%9B%E4%BD%9C/</url>
+    <content><![CDATA[<p>我是一个原创地理科普内容创作者，地图、文章、视频都是以原创为主。但我经历过很多次，我发布的内容浏览量平平无奇，而别人盗用我的原创地图，加个bgm和一些文字，竟然能爆火，以至于让我刷到。</p>
+<p>这让我意识到内容质量固然重要，但呈现方式更需要注意。所以我计划将过去制作的地图视频化。我会依旧更新最新的原创地图，但确实可以用“新瓶装旧酒”。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>关于深圳线下活动与课后学习的思考</title>
+    <url>/2026/03/17/%E5%85%B3%E4%BA%8E%E6%B7%B1%E5%9C%B3%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8%E4%B8%8E%E8%AF%BE%E5%90%8E%E5%AD%A6%E4%B9%A0%E7%9A%84%E6%80%9D%E8%80%83/</url>
+    <content><![CDATA[<p>这段时间，我沉迷于参加各种各样的活动：一人公司活动、国际宠物展会、电商与跨境电商活动、商业峰会、AI活动、OpenClaw活动等。活动参加了很多，自以为很忙很有帮助，但仔细想来，活动内容都差不多。这让我忽然意识到——基础知识就这么多。</p>
+<span id="more"></span>
+
+<p><strong>活动，其实就只提供了两种功能：</strong></p>
+<blockquote>
+<p>1.了解行业新闻，动态、趋势；（信息差）</p>
+<p>2.感受活动中的氛围，让自己能坚持下去。（这个赛道热不热）</p>
+</blockquote>
+<p>活动本身不负责教会你基础知识，通过参加活动来掌握那零星的知识是很傻的。所以最恰当的做法是：参加活动之前就提前掌握好基础知识；活动结束后，整理活动中获取到的信息，用于分析市场和锻炼自身商业头脑。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-17-image-20260317230913694.png" alt="image-20260317230913694"></p>
+<p>我很庆幸，能这么早就意识到之前的日常存在问题。接下来的日子，活动我会继续参加，但我会进行筛选：那些我已经掌握，或者用不到的知识，没必要花时间去参加（仅为了那虚无缥缈的“氛围”）。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>关于失去目标与无意义坚持的思考</title>
+    <url>/2026/04/06/%E5%85%B3%E4%BA%8E%E5%A4%B1%E5%8E%BB%E7%9B%AE%E6%A0%87%E4%B8%8E%E6%97%A0%E6%84%8F%E4%B9%89%E5%9D%9A%E6%8C%81%E7%9A%84%E6%80%9D%E8%80%83/</url>
+    <content><![CDATA[<h1 id="1-我当前的困顿"><a href="#1-我当前的困顿" class="headerlink" title="1 我当前的困顿"></a>1 我当前的困顿</h1><p>我曾尝试将博客经营得井井有条，但发现自己在坚持过程中慢慢变得不耐烦。正常，如果我真能保持下去，就不是INFP而是INFJ了。我更喜欢的记录方式，还是这种想到哪是哪儿，不需要规划的样子。</p>
+<p>说起来，我为什么失去了目标呢？我最近参加的活动，是在进行TEDxShenzhen面试后，参加一人公司跨境电商的活动，然后还去了跨境电商的展会。我不知道问题出在哪里，其实春节从老家回到深圳，我就已经没了当初的动力了。</p>
+<p>我依旧坚持阅读：《美丽与悲哀》《奥尔特曼传》《黄仁勋：英伟达之芯》《小狗钱钱》《消失的13级台阶》《百万富翁快车道》《咸的玩笑》，这些全是3、4月份读的书。</p>
+<p>我仍坚持锻炼财商：玩CashFlow现金流游戏（隔三岔五玩），玩手游芯片大亨（通宵4个消失通关），看Pitch的商业文章，看商业大佬的访谈…但是我依旧不知道自己的出路在哪儿。我知道商业的整体框架，也知道应该对各个节点逐个击破，但我似乎丧失了动力。</p>
+<p>金钱的缺失，甚至于手机流量的缺失，让我不自觉将注意力放到了书籍和各种所谓“自我提升”的行为上。但也让我迷失在“何为生活”的困顿中。一个月前我曾志得意满的认为，当下的努力肯定会对未来的我有帮助。TED的面试甚至还加强了自我认可，让我觉得可以申请深圳科创学院了。那么，问题出在哪儿呢？</p>
+<hr>
+<h1 id="2-我所能做的改变"><a href="#2-我所能做的改变" class="headerlink" title="2 我所能做的改变"></a>2 我所能做的改变</h1><blockquote>
+<p>我需要知道问题出在哪儿吗？似乎也不需要。</p>
+</blockquote>
+<p>面对问题，解决问题。遇到困难，解决困难。我需要做的是做出改变，去解决当前的困顿。该做什么，这才是我需要考虑的。</p>
+<p>做什么呢？<strong>下面是我能做出的改变：</strong></p>
+<ol>
+<li>放弃过于规范化的写博客方法，采用更随意的想到什么写什么；</li>
+<li>坚持每天写博客，一天至少写一篇；</li>
+<li>坚持每天阅读3小时以上，但没必要每本书都写读后感；</li>
+<li>增加每天玩商业游戏1小时，可以是电脑游戏，也可以是手游；</li>
+<li>要不要每周去一趟图书馆呢？还不确定；</li>
+<li>要不要每周参加一次活动呢？还不确定；</li>
+<li>要不要每周去街拍呢？还不确定；</li>
+<li>要不要找女朋友呢？还不确定；</li>
+</ol>
+<h1 id="3-再哔哔一会儿"><a href="#3-再哔哔一会儿" class="headerlink" title="3 再哔哔一会儿"></a>3 再哔哔一会儿</h1><p>有一次我从后海的活动结束回出租屋，在坐地铁的途中，一个在昆士兰大学留学的朋友给我打电话，由于信号不行所以我中途出地铁在大厅打电话，一不小心打了2个多小时。地铁扣超时费15元，我发到小红书然后很多人评论。其中有人羡慕还能找到打电话这么长时间的朋友——原来我曾习以为常的事情，这么多人是缺少的。忽然间，我很感恩自己能有这样的经历。我并不是自己认为的这样一无是处，一事无成。每个人都有价值。</p>
+<p>另外， 我是实打实认识到，通过坚持写文章输出，能够整理思绪，还能为接下来的行动制定方案和做心理准备。好处很多，坚持下去吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>准备开始进行视频制作？</title>
+    <url>/2026/07/12/%E5%87%86%E5%A4%87%E5%BC%80%E5%A7%8B%E8%BF%9B%E8%A1%8C%E8%A7%86%E9%A2%91%E5%88%B6%E4%BD%9C%EF%BC%9F/</url>
+    <content><![CDATA[<p>当我的地理科普公众号重新进入正轨，我就可以将精力放到另一个方向：创业公众号or地理科普视频制作。我跟ChatGPT探讨过，关于输入可以通过交叉学习，但是输出最好还是能集中一整天进行产出，中间不要换另一种产出内容。至于需要发散性的、灵感型的内容创作，例如微电影，则另说。</p>
+<p>昨天又和小伙伴微信通话聊了五个多小时，有点启发，但是不想在这里多说。我为什么突然在凌晨想写这篇博客，是因为在刷YouTube时，刷到一个YouTuber一共有4W粉丝，每个月的播放量在30-70w之间，每个月收入在1000-3000美金。我算下来差不多一天需要1w的播放量，每天收入200+人民币，也就是说ecpm在20元左右。和我的公众号区区2元相比，那可是翻了十倍。还有就是，她的视频剪辑很简单，并没有花里胡哨的动效，但依旧能吸引别人关注，我想我也可以不用太关注、太去琢磨把视频做得完美，只要及格就可以发布到YouTube上了。回想小红书和公众号，一开始的内容也是惨不忍睹，也是在不断尝试中，找到最好的表现方式。重点还是，<strong>先做先发</strong>。</p>
+<p>然后我还刷到了一个国外女性做地理科普视频的，这一期视频是关于南极科考的。我也想未来能通过自媒体实现环游世界的梦想，所以我立马从床上起来开始写这篇博客。</p>
+<p>说起创业公众号，我打算花两天时间，将之后半个月的文章素材准备好，并定时发布。之后的精力就全放在地理科普视频的制作上。我对创业公众号并不太抱有期望，因为我的唯一实名认证机会已经给了【那山那海那座城】的公众号了，这个创业公众号哪怕做起来了也不能开通盈利。但为什么还要做这个号，因为我需要将学到的东西写出来，或者说将思绪整理清楚 ，把问题显像化。</p>
+<p>身边创业的小伙伴都在前进，快速的前进，而我还在慢吞吞的爬着。自由职业者最需要克服的，其实是对自己生活的掌控，对自己行为的管控。我需要想一些法子让自己加加速了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>关于马云的湖畔大学演讲</title>
+    <url>/2026/03/16/%E5%85%B3%E4%BA%8E%E9%A9%AC%E4%BA%91%E7%9A%84%E6%B9%96%E7%95%94%E5%A4%A7%E5%AD%A6%E6%BC%94%E8%AE%B2/</url>
+    <content><![CDATA[<p>今天，我无意间刷到了马云在湖畔大学的演讲，一个小时左右。说实在的，是有很多收获，虽然我总结不出多系统的内容，但正如演讲中所说的，中国人善于<em><strong>悟道</strong></em>，我相信在我持之以恒地浸淫在商业思考中，也能想明白这些事情。</p>
+<span id="more"></span>
+
+<hr>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-16-image-20260316120211714.png" alt="马云湖畔大学演讲"></p>
+<p>视频中提到使命、愿景、组织、人，公司文化等，以及其它公司需要注意的细节，对我而言可能有些早了。因为当前社会OPC的兴起，或许不需要太早掌握管理这门课，换句话说，应该是不用花太多时间在琢磨制度、KPI这些事情上。</p>
+<p>但是里面有句话我觉得可以记住：</p>
+<blockquote>
+<p>小公司看招人、大公司看裁人。</p>
+</blockquote>
+<p>小公司重点在选择找什么样的人，这决定了公司未来往哪儿走；大公司重点在去掉什么样的人，决定了公司不想往哪儿走。</p>
+<p>马云还说，年轻人需要有四个能力：乐观主义、抗击打能力、自我反省能力、担当能力。</p>
+<hr>
+<p>这个视频，至少让我知道了湖畔大学的存在，这是一个和MBA类似的高管教学平台，我之后可以多留意湖畔大学的课程。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>关于经济学、商业，如何融汇贯通的思考</title>
+    <url>/2026/03/10/%E5%85%B3%E4%BA%8E%E7%BB%8F%E6%B5%8E%E5%AD%A6%E3%80%81%E5%95%86%E4%B8%9A%EF%BC%8C%E5%A6%82%E4%BD%95%E8%9E%8D%E6%B1%87%E8%B4%AF%E9%80%9A%E7%9A%84%E6%80%9D%E8%80%83/</url>
+    <content><![CDATA[<p>我把自己目前的学习分为这么几个阶段：</p>
+<blockquote>
+<p>第一阶段：《富爸爸》系列，意识到B象限和I象限才是最正确的选择；</p>
+</blockquote>
+<blockquote>
+<p>第二阶段：经济学、金融知识积累；</p>
+</blockquote>
+<blockquote>
+<p>第三阶段：创业课程学习与实践；</p>
+</blockquote>
+<span id="more"></span>
+
+<p>这么看来，我的路径似乎很清晰明了，但我当前困惑的点也正是在这儿。首先，简要说明一下路径。在<strong>第一阶段</strong>，我意识到需要告别打工者思维，从E和S象限，往B和I象限努力。也粗浅了解<font color=red><strong>杠杆</strong></font>在整个金钱游戏中的重要性，以及现金流和资产负债表。<strong>第二阶段</strong>，我通过阅读基础的经济学书籍，如《小岛经济学》；学习金融知识，如《硅谷101》、《小Lin说》等；以及其它课程，对整个世界的经济运作有了基础的认知。<strong>第三阶段</strong>，阅读大量硅谷明星公司的传记，如《FaceBook》、《支付战争》、《解密Instagram》、《孵化推特》等，能了解创业者的路程以及给自己打打鸡血；专门学习创业课程，例如《YC创业营》的书籍与斯坦福大学创业课；阅读公司相关书籍，如《一本书读懂财报》、《肖星的财务思维课》，掌握开公司需要知道的内容；看各种商业大佬的访谈和演讲，例如刘强东、段永平、埃隆马斯克、AI圈大佬的播客等，吸取大佬的知识；此外，还有通过参加深圳各种线下活动、讲座、圆桌对谈、峰会、会展，来扩大见识。</p>
+<p>好，那么我困惑在哪儿呢？我意识到，虽然知道很多名词，但是并没有很好的将它和别的知识点融汇贯通。加上OpenClaw这个事情让我对科技的速度有点FOMO和焦虑，以及当前入不敷出的状态，所以产生自我怀疑。</p>
+<p>但我花了几天时间，到现在我终于想到了一个很好的解决办法：跟AI聊天。我让豆包帮我梳理了整个路径，让它帮我捋清楚知识点。我的极强的行动力、学习能力，加上豆包的提醒、辅助思考、复盘能力，似乎没什么能够阻止我成长的。</p>
+<p>首先记住最重要的一句话：</p>
+<blockquote>
+<p><font color=red><strong>所有商业动作，本质都是：用更低的成本，更快地满足别人的需求，然后把这件事变成可重复、可放大的系统。</strong></font></p>
+</blockquote>
+<p>我学的所有商业名词，都是为了这句话服务的。</p>
+<h2 id="需求-痛点"><a href="#需求-痛点" class="headerlink" title="需求&#x2F;痛点"></a>需求&#x2F;痛点</h2><p>不是“用户想要什么”这么浅。经济学本质：</p>
+<blockquote>
+<p>·人有欲望，但资源有限；</p>
+<p>·他自己解决不了，或解决起来成本太高→这就是痛点。</p>
+</blockquote>
+<p>我做产品，就是<strong>帮他们把“成本”降下来</strong>。</p>
+<h2 id="MVP（最小可行产品）"><a href="#MVP（最小可行产品）" class="headerlink" title="MVP（最小可行产品）"></a>MVP（最小可行产品）</h2><p>对应小岛经济学里的知识：<strong>先储蓄一点资本（资金、技能等），造个简陋工具试试好不好用，好用再投入更多资本升级</strong>。MVP不是随便做个烂东西，其经济学意义是：</p>
+<blockquote>
+<p>用<strong>最少的成本</strong>，验证<strong>需求是不是真的</strong>，避免把所有资本（时间、资金、能力）砸进一个没人要的东西里。</p>
+</blockquote>
+<p>这就是<strong>风险控制</strong>，是最基础的经济理性。</p>
+<h2 id="反馈-→-迭代-→-热循环"><a href="#反馈-→-迭代-→-热循环" class="headerlink" title="反馈 → 迭代 → 热循环"></a>反馈 → 迭代 → 热循环</h2><p>这就是<strong>市场机制</strong>。</p>
+<blockquote>
+<p>·用户给钱 &#x2F; 点赞 &#x2F; 关注 &#x3D; <strong>投票</strong></p>
+<p>·没人用 &#x3D; 你的生产<strong>不被市场认可</strong></p>
+<p>·改到有人持续用 &#x3D; 你和市场形成<strong>正向循环</strong></p>
+</blockquote>
+<p>生产 → 交换 → 积累资本 → 扩大生产，就是<strong>经济增长的最简模型</strong>。</p>
+<h2 id="SOP（标准作业流程）"><a href="#SOP（标准作业流程）" class="headerlink" title="SOP（标准作业流程）"></a>SOP（标准作业流程）</h2><p><strong>富爸爸 B 象限的核心就是：SOP。<strong>SOP 降低了</strong>协作成本、学习成本、犯错成本</strong>，让效率指数级上升。</p>
+<h2 id="商业模式"><a href="#商业模式" class="headerlink" title="商业模式"></a>商业模式</h2><p>商业模式 &#x3D; 你怎么持续赚钱的经济闭环。最朴素的三问：</p>
+<blockquote>
+<p>·你帮谁省成本 &#x2F; 解决问题？（需求）</p>
+<p>·你用什么帮他？（产品 &#x2F; MVP）</p>
+<p>·他为什么愿意持续给你钱？（重复 &#x2F; 系统 &#x2F; SOP）</p>
+</blockquote>
+<p>商业模式通了，就是<strong>一个小型经济体跑通了</strong>。</p>
+<h2 id="AI总结的表格"><a href="#AI总结的表格" class="headerlink" title="AI总结的表格"></a>AI总结的表格</h2><p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-10-image-20260310034406213.png" alt="image-20260310034406213"></p>
+<h2 id="AI的建议"><a href="#AI的建议" class="headerlink" title="AI的建议"></a>AI的建议</h2><p>它给我一个最简单的 “贯通训练”：我以后看到任何商业词，只问自己三句：</p>
+<blockquote>
+<ol>
+<li>它<strong>节约了什么成本</strong>？</li>
+<li>它<strong>提高了什么效率</strong>？</li>
+<li>它让<strong>哪一环变成可复制</strong>？</li>
+</ol>
+</blockquote>
+<p>能回答出来，我就<strong>真懂</strong>了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>冬天是享受生活、感悟自我的好时机</title>
+    <url>/2026/10/06/%E5%86%AC%E5%A4%A9%E6%98%AF%E4%BA%AB%E5%8F%97%E7%94%9F%E6%B4%BB%E3%80%81%E6%84%9F%E6%82%9F%E8%87%AA%E6%88%91%E7%9A%84%E5%A5%BD%E6%97%B6%E6%9C%BA/</url>
+    <content><![CDATA[<p>我在想，为什么北欧人容易得抑郁症，因为冬天让人思考自身，而优渥的生活会让人没有冲劲。</p>
+<p>我很庆幸自己生活在小冰期，体感的“冷”也能给自己内心降温。我自觉，当下的我焦虑、没有安全感、情绪起伏不定。</p>
+<p>最近我的生活状态非常不好，创业进展缓慢，作息混乱。但深圳的一夜降温，让我开始从焦虑转向内心的关照。我竟然有阅读陀思妥耶夫斯基和托尔斯泰作品的想法，而且，开始留意学习商业知识过程中，知识是怎样进入我脑子的，一种知识成为养料、成为建材，构筑我脑中大厦的满足感。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>创业公司，关于创始人团队的思考</title>
+    <url>/2026/03/05/%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%85%B3%E4%BA%8E%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%9B%A2%E9%98%9F%E7%9A%84%E6%80%9D%E8%80%83/</url>
+    <content><![CDATA[<p>在决定创业之前，我阅读了很多硅谷明星公司的传记，包括YouTube、推特、Facebook、Instagram、snapchat、苹果…以及我看了不少商业大佬的访谈、还有YC创业营的公开课，给我关于创始人团队的启发就是——一块开公司之前，股权一定要先谈好。</p>
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-03-05-image-20260305224527839.png" alt="image-20260305224527839" style="zoom: 33%;" />
+
+<p>上面这几本书，是我在深圳龙岗出租屋时阅读的。</p>
+<p>创业，找到志同道合的人不容易。创业初期，招聘合伙人、员工都要谨慎，在没有把握的情况下，我更愿意招募硅基员工，即类似OpenClaw这类的AI。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>创业还是工作？</title>
+    <url>/2026/05/01/%E5%88%9B%E4%B8%9A%E8%BF%98%E6%98%AF%E5%B7%A5%E4%BD%9C%EF%BC%9F/</url>
+    <content><![CDATA[<p>我为什么一直在创业和工作之间犹豫？因为创业，我目前并没有探索出商业闭环，而去工作，只是完成别人已经实现商业闭环的某个环节，公司肯招我，表示需要我某方面的能力，因此对我并不会有太大的难度。</p>
+<hr>
+<p>我已经很不要脸的投了<strong>字节跳动</strong>的简历，虽然我知道大厂很难进，但是试试并不会有什么损失，所以大胆投递。此外，在参加活动以及这段时间无所事事中，我有点想念稳定被托住的感觉，我需要一个稳定的社交环境来找到自己在社会中的定位。所以，我可能还是会选择投简历到各个公司，公司类型包括：地理类、机器人类、一般销售类。</p>
+<p>BOSS直聘上投简历，总是容易石沉大海，所以我更倾向于发电子邮件。</p>
+<p>为了让自己的简历更丰富多彩，我决定丰富自己的地理网站，证明有能力开发webgis的能力，以及各种关于数据库、服务器、前端框架等内容的了解。如此，接下来的日子就有努力的方向了——地理网站的开发。</p>
+<p>我的私心是，地理网站开发，一方面能丰富我的简历，一方面能测试市场的反应。每天花费几个小时开发，能让我的生活不至于太虚度，还能满足前面的需求，其实是一举多得的。当然，这只是我当下的想法，未来如何，还是未知。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>即将去香港体验科技，说说近况</title>
+    <url>/2026/05/04/%E5%8D%B3%E5%B0%86%E5%8E%BB%E9%A6%99%E6%B8%AF%E4%BD%93%E9%AA%8C%E7%A7%91%E6%8A%80%EF%BC%8C%E8%AF%B4%E8%AF%B4%E8%BF%91%E5%86%B5/</url>
+    <content><![CDATA[<p>说起近况，只能说依旧目标迷失。参加黑客松志愿者后，后劲有点大，出现了戒断反应。我对当前生活进行了反思，算是破了些旧行为，但是新的行为准则还没有建立起来，所以我这段时间一直是无头苍蝇的状态。</p>
+<p>幸好黑客松期间认识了一些优秀的小伙伴，约了一个小伙伴明天一块去香港体验Apple Vision Pro, 期待一波。我的生活呢，首先一直在支出，却没有收入，所以很是焦虑。而且已经有点对创业感到模糊，对商业失去了信心，有种投入后发现收效甚微的感觉。所以，可以说当前的我还在调整状态中。</p>
+<p>我并没有持续产出，输入也产生了倦怠，所以更多时候我是在漫无目的地刷手机，不想玩游戏，只是单纯且无聊地看乏味的B站。我觉得这段时间是很值得记录下来的，但是记录什么呢？记录感受吧。</p>
+<p>我知道自己有一些长处，但是对我而言这些长处并没有带给我自信，而是对某些场面比较无畏罢了——因为我知道哪怕靠随机应变，我也能应付那些场面。但下一步？我的短处在哪？我需要提升哪方面的能力？毫无头绪。还有，我黑客松志愿者期间的表现，究竟是我在深圳前段时间努力提升自己导致的，还是我本人就是如此，我也不清楚，这就让我无法客观的评价在深圳创业前期的准备正确与否。不可否认，在深圳这段时间，我的人脉有了很大的提升，但我个人能力、眼界、修养是否有长进，需要打个问号。</p>
+<p>玩商业游戏，你会发现机会会随着你按部就班做人物出现，并让你升级到下一等级。而现实生活中，光想不做则什么都不会改变，甚至于哪怕你做了些努力，其收效甚微无法影响生活。我虽然在早期，开发了些网站、做了博客，但是对我究竟有什么帮助呢？不好说。那我究竟做什么才是真正有帮助的？——在这里单指输出、行动方面的。（输入部分我知道什么是对的，但无奈没啥坚持的欲望，例如学习英语、学习商业知识、研究市场，作为行动则是阅读、听讲座播客、做线上调研）。</p>
+<p><strong>金钱游戏</strong>果然不是这么容易玩的。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>创业准备期的一些思考</title>
+    <url>/2026/03/08/%E5%88%9B%E4%B8%9A%E5%87%86%E5%A4%87%E6%9C%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</url>
+    <content><![CDATA[<hr>
+<p>OPC（一人公司）在深圳很火，圈子里很多人都在讨论。openclaw目前我还没看到很好的落地场景，而创业圈子里已经有很多在探索，也有很多围观者筹划着进入。焦虑，从众心理，围绕在深圳上空。</p>
+<span id="more"></span>
+
+<p>我虽然有很多待办事项，但是我依旧焦虑。排除创业初期入不敷出的焦虑，更多的是探索期的迷茫。参加很多创业活动，大致知道了创业的流程。我知道自己还有很多需要学习的，需要培养商业嗅觉、发现需求；制作出解决用户痛点的产品；通过路演、社媒运营等提升曝光量；通过用户反馈来改善产品。此外，还要对产品的未来有长期规划，对公司进行战略布局，学习关于公司的一切（股权、融资，不一而足）。公司方面、个人方面，都有很多需要学习的。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-08-Gemini-Generated-Image-yhwcngyhwcngyhwc.png" alt="个人优势"></p>
+<p>说说我的个人优势吧。</p>
+<blockquote>
+<p>自由职业者，拥有充足的个人时间；</p>
+</blockquote>
+<blockquote>
+<p>爱好阅读，因此能获取到更加优质的内容；</p>
+</blockquote>
+<blockquote>
+<p>强大的信息获取能力，我能在短期内收集到各种活动的信息（线上线下）；</p>
+</blockquote>
+<blockquote>
+<p>极强的学习能力。这点是我在深圳旅居期间认知到的，我能很快理解知识点；</p>
+</blockquote>
+<blockquote>
+<p>极强的执行力。从决定到执行，一般不超过一周，甚至有些事情，当天决定，当天解决；</p>
+</blockquote>
+<blockquote>
+<p>心态开放，接受未知，乐意尝试新鲜事物。</p>
+</blockquote>
+<p>劣势暂不在这里说，等我另一种状态下，一种反思、自省的状态下再进行分析。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>即将沉湎于哲学中的我</title>
+    <url>/2026/05/13/%E5%8D%B3%E5%B0%86%E6%B2%89%E6%B9%8E%E4%BA%8E%E5%93%B2%E5%AD%A6%E4%B8%AD%E7%9A%84%E6%88%91/</url>
+    <content><![CDATA[<p>毫无头绪，是我这段时间的真实写照。</p>
+<hr>
+<p>各种烦恼接踵而至，我挣扎了大半个月，在酒精的作用下，我开始进行哲学思考。我忽然意识到，曾经因为年轻所以稚嫩的哲学观，在经过这几年的历练后，理应会变得成熟且迷人。更何况有些哲学家在发表著名哲学作品时的年龄，比我现在还小，这让我对尝试理解他们的思想有了底气。</p>
+<p>害怕什么？我一直在害怕什么？随着年龄的增长，我发现都是些毫无意义的恐惧，发现也就那样。整个社会，只不过是披着规范皮囊下的草台班子，何惧之有。我当下的思想、状态，似乎与加缪的观点特别契合——无所谓。</p>
+<p>我像一个思想的消费者，哲学的消费者，我沉湎于哲学之中，我感受一切，但我并不进行输出。我要不要成为一个生产者？在我当前的思想中，对生产者是很追崇的，我并不想作为一个消费者度过一生。但我当下却沉湎在其中，我想感受19世纪、20世纪的哲学家们的思想，我想中毒、我想酒精麻痹思考、我想产生幻觉、我想进入幻象…说白了，我想逃避现实。</p>
+<p>逃吧，这个世界好陌生。孤独，虽然身边一堆人，但为什么还是好孤独。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>凌晨2点，醒来有感</title>
+    <url>/2026/07/28/%E5%87%8C%E6%99%A82%E7%82%B9%EF%BC%8C%E9%86%92%E6%9D%A5%E6%9C%89%E6%84%9F/</url>
+    <content><![CDATA[<p>为什么凌晨2点起来？因为我作息混乱，早早就睡下了。刚开始是舍不得睡，但是现在醒来后，看到手机停留在之前“舍不得放下”的视频界面，觉得恶心，一点想看的欲望都没有。忽然觉得，这样毫无营养、没有品味和审美、无脑的视频，我睡前为什么看得这么津津有味？——没错，我说的就是AI短剧。</p>
+<p>但是说来也怪，有时候睡前为了让自己减少负罪感而打开的历史频道、财经频道用来听书洗脑子，醒来后也没啥印象和也觉得没啥意思。也就是说，无论内容好坏，只要不经过思考、同时也非“亲身经历”的内容，仅仅作为内容流过脑子，是留不下任何东西的。这确实更像一种精神毒品，用的时候多巴胺大量释放，但第二天反思发现毫无兴致可言。</p>
+<p>我不知道这种感悟能否对我未来决策产生影响。看了一些游戏视频，给我的一个感受就是：不要循规蹈矩，要用收获到的经验、积分去升级道具，解锁新场景，这样才能撬动杠杆。换到现实社会我觉得同样适用。至于上面所提到的“毫无兴致可言”的内容，我可以通过在现实生活种提前识别规避掉，对我未来生活可谓一劳永逸。生活本身没有什么意义，价值是人类自己赋予的，没有可能说成天刷短视频的日子是快乐的，而看起来无聊的日子是不值得过的。我可以在所谓“无聊”的日子中，找到新的乐子，自己创造的乐子，能对我未来产生积极影响的乐子。</p>
+<p>那么，哪些行为可以规避了呢？</p>
+<blockquote>
+<p>1.睡前刷的那些放松视频，除了转移注意力外没啥帮助；我完全可以去找到更好的替代方案来放松，或者转移注意力。</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>唯时间不可虚度，唯艺术不可辜负</title>
+    <url>/2026/05/31/%E5%94%AF%E6%97%B6%E9%97%B4%E4%B8%8D%E5%8F%AF%E8%99%9A%E5%BA%A6%EF%BC%8C%E5%94%AF%E8%89%BA%E6%9C%AF%E4%B8%8D%E5%8F%AF%E8%BE%9C%E8%B4%9F/</url>
+    <content><![CDATA[<p>如题，当我不知道干什么的时候，可以投身于艺术。切不可盲目跟随生活惯性，做出浪费时间的举动。</p>
+<p>我需要说这段时间经历了什么吗？可以说。也可以把这段时间脑子里碰撞产生的各种思想一股脑全写出来，毫无逻辑的写出来。</p>
+<hr>
+<p>今天是5月的最后一天，时间过的很快，我这段时间经历了不少事情，但总可归为参加活动、维系创业关系。</p>
+<p>……</p>
+<p>我还是从自我内心开始剖析吧。</p>
+<p>我渐渐明白了商业世界的逻辑，人脉是很重要的，但大伙对你的认可只靠混脸熟是不行的，还需要拿出实实在在能证明能力的东西。所以，我需要开发产品，需要学习融资，需要多参加活动，甚至多发表言论。我相信长久混迹于这个创投圈子里，会让我慢慢变得游刃有余，得心应手。但我也深知自己并非热衷呆在这个圈子内，我内心仍旧只喜欢跟自己契合的人交往、合作。</p>
+<p>我在某些方面，会吸引某类人接近我，这其实算是我的优势之一，因为这会让我面临更轻松的人际关系。</p>
+<p>我还是无法静下心来长时间阅读（短期可以，在通勤时段我还能微信读书一整个小时），我自认为是状态还没调整过来。我深知我的读书角、床尾放着这么多蕴含“真知灼见”的书籍，却无法消受的可叹，可强迫自己阅读其效果及其有限，倒不如——放松、享受艺术、享受音乐。</p>
+<p>除了创业，我更应该思考自己的生活本身。我想过什么样的生活？我知道思维锻炼的重要性，也知道假设性问题对锻炼思维的重要性。</p>
+<hr>
+<p>我接下来生活做的事情，是要允许思考同时进行的事，允许发散思维的事。阅读是主动引导式思考、听歌欣赏艺术则是发散式思考、玩游戏是天马行空思考、发呆是冥想式思考，都是挺好的选择，唯有刷视频是对思考毫无助长的，所以必须pass.</p>
+<p>有一个点我需要注意的，是我需要维系一种较为亲密的能够说心里话的朋友关系。孤独不可取。胡乱说一通，狗屁不通，但是无所谓。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>及时止损，状态不行立刻换脑子</title>
+    <url>/2026/05/11/%E5%8F%8A%E6%97%B6%E6%AD%A2%E6%8D%9F%EF%BC%8C%E7%8A%B6%E6%80%81%E4%B8%8D%E8%A1%8C%E7%AB%8B%E5%88%BB%E6%8D%A2%E8%84%91%E5%AD%90/</url>
+    <content><![CDATA[<p>我应该要早点意识到，当状态不行时候，及时止损，不要浪费时间。</p>
+<hr>
+<p>捋一下时间，当黑客松结束，我的状态就不行了。当时是4月25日，到现在差不多是半个月。期间我阅读很艰难，创作也没有灵感，我一直尝试逼迫自己学习、阅读、创作，但是终以失败告终。就这样维持这种拿不起又放不下的状态，刷B站都开始厌倦了，对那些无聊的视频同样无可奈何，没意思但又没有其它选择。但其实，有的选，这就是写这篇博客的目的。</p>
+<p>其实，当我发现状态不对时，就该转换了。但我的脑子已经开始产生惯性，遇到什么事情下意识思考商业逻辑、商机、评估商业前景…还有各种和科技发展相关的思考——毫无疑问，黑客松的小伙伴给我带来了新鲜的视角，但很明显并不符合我当下的状态。昨天我忽然意识到，成天聊BCI脑机接口，但这个领域离我太过遥远，她们都是相关从业者，或者即将入学该专业，而我就是一个门外汉，我花这么多时间和精力在这个上面是多余的。然后我就想着回到原来的状态，即创业的状态，重新开始学习商业中的各个节点，开发产品以及学习英语。但是，我还是迟迟没能调整好状态，直到今天，直到现在，我又意识到——倒不如彻底放下。</p>
+<p>放下什么？放下创业、放下学习、放下科技、放下商业、放下焦虑，去体验生活、感受生活、观察世界（不去思考、评判）。</p>
+<p>我错误在于，状态不行却没能及时抽身出来，这种感觉和初高中很相似，就是能意识到当下存在问题，却无法抽离。如果给过去的自己一个建议，我会说——放个假吧，给自己一周时间去山里、去海边、去任何地方，忘记忧愁，活在当下。与其迷迷糊糊、焦虑地度过初中三年、高中三年，不如花一周时间去彻底过一种不一样的人生。<em>（等弟弟妹妹高中状态差时候，我也可以这么做）</em></p>
+<p>理智脑和感性脑，需要交替使用——当我说：“我被困在了深圳”。想想都觉得可笑，谁困你了？还不是自己没想明白罢了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>四月中旬，下一步是什么？</title>
+    <url>/2026/04/15/%E5%9B%9B%E6%9C%88%E4%B8%AD%E6%97%AC%EF%BC%8C%E4%B8%8B%E4%B8%80%E6%AD%A5%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F/</url>
+    <content><![CDATA[<p>首先自我反省：已经有一段时间没有写博客了。哪怕期间经历了些值得记录的事情（如TEDxShenzhen志愿者线下聚会），我却迟迟没有动笔。</p>
+<hr>
+<p>那么是什么导致我重新开始记录呢？是Dan Koe的文章：<a href="https://letters.thedankoe.com/p/im-begging-you-to-write-more-essays">I’m begging you to write more essays - by DAN KOE</a>。怎么说呢，我这段时间又失去目标了，但也还算是坚持着学习和阅读，并没有太过于颓废——公众号倒是有段时间没有碰了。</p>
+<p>我依旧看书，虽然开始看不下去了。但是我重新开启了用多墨PTE学习英语的安排，并且开始刻意多看英语文章，代替中文阅读。还在用尚雯婕学习法练习口语。</p>
+<p>我需要注意的“毛病”是：花了太多时间在玩游戏上——虽然那几款游戏是套着商业学习的外衣来玩的。所以我最新的安排是，每周限定玩游戏时间不超过3小时。</p>
+<p>由于没赚到钱，所以我有点慌了。又因为TEDxShenzhen给我的信心，我开始琢磨投简历到机器人公司，做销售，至少能赚一点钱——虽然不知道究竟能不能有公司“收留”我，但先投再考虑下一步的问题。</p>
+<p>不得不说，创业的一个问题就是，知道创业的各个流程，但是很多细节完全没经验。我学会了，但是没法去应用，咋办呢？</p>
+<hr>
+<p>吐槽一下出租屋，因为我住在顶楼，深圳的夏天又很热，所以房间呆着并不太好受，因此目前的方案是大部分时间在天台阅读，减少在出租屋的时间。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>在商业、哲学、社会、犬儒中，选择了觉知</title>
+    <url>/2026/05/18/%E5%9C%A8%E5%95%86%E4%B8%9A%E3%80%81%E5%93%B2%E5%AD%A6%E3%80%81%E7%A4%BE%E4%BC%9A%E3%80%81%E7%8A%AC%E5%84%92%E4%B8%AD%EF%BC%8C%E9%80%89%E6%8B%A9%E4%BA%86%E8%A7%89%E7%9F%A5/</url>
+    <content><![CDATA[<p>好的，我又有新想法了。之前写了这么多篇博客来分析、引导自己，现在又把自己引导了“心流”上——我开始选择通过自我觉察来改变生活。</p>
+<hr>
+<p>《心流》那本书，我很早就看过，而且内容印证了我初中小学时候产生的那种体验。《心流：最优体验心理学》是该作者延伸的新书，我目前在看的就是这一本。刚看完第一章，交给我的方法是：</p>
+<blockquote>
+<p><font color=red><strong>时时刻刻发掘每一事件中的回馈。</strong></font></p>
+</blockquote>
+<p>我深以为然，因为这是一个不挑环境就可以执行的方案。而且从自身出发，你能做出的反应又能有多少种呢？总有穷尽的时候，通过反反复复觉察，也就是说，你会越来越了解自己。</p>
+<p>我这算不算病急乱投医呢？不清楚。但我寻找解决办法，总比躺平强。</p>
+<p>那么，我是否应该在之后的博客中，对我的各种反应、回馈进行记录呢？保留意见。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>当环境配不上你的努力、野心以及期待</title>
+    <url>/2026/05/22/%E5%BD%93%E7%8E%AF%E5%A2%83%E9%85%8D%E4%B8%8D%E4%B8%8A%E4%BD%A0%E7%9A%84%E5%8A%AA%E5%8A%9B%E3%80%81%E9%87%8E%E5%BF%83%E4%BB%A5%E5%8F%8A%E6%9C%9F%E5%BE%85/</url>
+    <content><![CDATA[<p>为什么忽然想聊聊这个话题，是因为这次报名的志愿者活动让我觉得很无趣。</p>
+<hr>
+<p>活动名称就不说了，总之是一个AI相关的活动，为期5天，朝九晚六，主要是我每天往返通勤时间是四个小时。当然这只是其中一个原因，还有就是这个环境以及人员的构成，让我觉得之前的努力白费了，辛辛苦苦提升自己，结果混进了挺low的人群中。才是第一天，已经让我开始思考要如何说服自己安稳且不浪费时间的度过这段时期了。</p>
+<p>这让我会想起几个月前，报名参加社区图书馆的志愿者，无聊且毫无希望，纯纯大冤种。</p>
+<p>我其实早该意识到，我需要一个优秀的环境激励我成长，且我适应能力很强。而糟糕的环境浪费时间不说，还损害我的精力、污染我的精神世界。</p>
+<p>我想遇到有意思的人，做有意思的事，小伙伴都在为自己的未来所努力奋斗。我遇到过，所以我相信还会再遇到，这是我当下努力提升自己的动力。而也因此，我并不喜欢和固步自封的人交朋友，也不喜欢和眼界不高的人交朋友，更不喜欢和boring的人交朋友。SO，很遗憾，我过去结识的大部分人PASS掉了。我并不认为自己是慕强，因为我对社会公认牛逼的那类人并不是很感兴趣，我更喜欢有趣的人，以及有思想的人，或者对未来有憧憬的人。我之所以这么说，是因为我真的遇到了这些好朋友，跟TA们聊天很开心，相处很愉快。</p>
+<hr>
+<p>回到标题，<strong>当环境配不上你的努力、野心以及期待</strong>，我该怎么办？当然是坚定不移的提升自我，不固步自封，争取早日“脱离苦海”了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>培养解决问题的能力，而非技术，技术只是手段</title>
+    <url>/2026/07/31/%E5%9F%B9%E5%85%BB%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E7%9A%84%E8%83%BD%E5%8A%9B%EF%BC%8C%E8%80%8C%E9%9D%9E%E6%8A%80%E6%9C%AF%EF%BC%8C%E6%8A%80%E6%9C%AF%E5%8F%AA%E6%98%AF%E6%89%8B%E6%AE%B5/</url>
+    <content><![CDATA[<p>今天的经历让我开始重新反思，自己的之前关于创业的学习路径以及方案是不是有问题。首先不得不说，我的脑子还是太混乱了，哪怕因为运气将企业做起来了，但肯定走不长——这是我个人底质决定的，我太混乱了。</p>
+<p>说说今天早上什么情况。昨晚云南卡的手机流量莫名超了，我今天打电话给移动客服。我发现自己并不能很好的将自己的诉求告知，而只是情绪输出；另外，客服提示她不能直接告诉我该怎么做，但我提出的方案她能给出补偿，但前提是我说的内容要符合移动补偿的要求。这让我意识到，我欠缺讲清楚一件事的能力，以及站在对方角度，让对方不为难又能解决问题的能力。——说起来，就这两个能力，就能在创业圈混得风生水起了。</p>
+<p>你说，都知道创业需要有很多特质，但是究竟是哪些呢，却没有一个清晰的所以然，依旧是一团乱麻，依旧不求甚解。最终花了这么多时间和精力，却没有找到考点，没有赌对题目。</p>
+<p>其实，这种“为人处世”的能力是可以培养的。说起来，输入再多，你不经过自己的脑子琢磨出让自己信服的观点，也是没用的。习武之人只需要反复打磨反应，不需要过脑，但是我这种需要创业的，脑子比身体下意识反应更重要。我对现在生活中不满的所有地方，其实都能琢磨出解决办法。而我常常因为惯性，做了一种奇怪的行为——要么大量输入，要么转移注意力，要么从输出中寻找自我认可。</p>
+<blockquote>
+<p>不喜欢当下的出租屋环境？</p>
+<p>感觉自己对市场敏锐度不够？</p>
+<p>对创业者需要提升的能力一头雾水？</p>
+<p>生活质量不高？</p>
+<p>不够享受当下，心怀感激？</p>
+<p>控制不住刷短视频，浪费时间？</p>
+</blockquote>
+<p>打游戏，能锻炼你的商业思维、逻辑思维、战略思维，但是还有很多思维是需要现实社会的反馈的。我更应该把自己的肉体当作游戏里的一个人物，我通过给自己安排各种行为，最终一步步打怪升级。反正，通过内省观察自己，更了解自己；通过安排“任务”，提升能力、认知。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我将开启一个新的习惯</title>
+    <url>/2026/04/07/%E6%88%91%E5%B0%86%E5%BC%80%E5%90%AF%E4%B8%80%E4%B8%AA%E6%96%B0%E7%9A%84%E4%B9%A0%E6%83%AF/</url>
+    <content><![CDATA[<p>我迷茫的时间，一般不过半个月。在低迷一段时间后，我会不自觉地开始寻找解决方法，去掉迷雾。这篇博文将是我养成一个新习惯的开端：整理一天的观影、阅读的思考，并记录下来。——有点像高中时期写的读后感，用读后感的名义，实则写对生活、对社会、对自己、对人生的看法。</p>
+<p>阅读也好，看纪录片也好，我的最终目的是促进思考、启迪思想。看后不经过思考的内容，顶多算娱乐（刷短视频、看八卦新闻等），而我目前阶段，思考以及促进思考的时间要占到我日常生活的80%，也就是说扣除休息的8个小时，剩下的16个小时中，13个小时用在学习、阅读、思考上，真正娱乐的时间只能有3个小时（玩商业游戏算在里面吗？不一定）。</p>
+<p>今天中午醒来，到天台阅读《咸的玩笑》最后一点内容。*在这里反思一下之前的、错误的计划，即整理一个已读书单，然后每看完一本书就写博客记录下来——太过刻意、笨拙，实际操作并不经过思考，仅仅是搬运工。我还是习惯有感而发，习惯不强迫。*回到《咸的玩笑》这本书，我总共花了3天把这本书看完，这算是第一本我真正意义上看完的刘震云的小说。这本书确实给我很多启发，但在我目前阶段来说依旧算是偏放松性质的——商业传记、金融科普、经济原理是我当前的主轴。因此这本书不想做太多思考总结，阅读过程中有感悟就行。</p>
+<p>这本书结束后，我立马打开了新的书《哈萨比斯：谷歌AI之脑》，我阅读这本书的目的是——我失去了目标，厌烦了各种商业、经济、金融的书籍，需要一本创业的传记来给自己打打鸡血。当天看了三四个小时吧，看下来，这本书很值得接着阅读。</p>
+<p>差点忘了一件事，我昨天花了4个多小时，玩完《芯片大亨》这个游戏，虽然也写了一篇博文，但总归是太模式化，现在完全可以再多写一些。总而言之，言而总之，这个游戏的商业模式还是较为简单的，也能让我多了解一些关于芯片相关的知识，总归是好的。然后我今天又在taptap上找了一些和商业金融相关的游戏，打算都玩玩——当作阅读、学习之余的放松之选。（之前习惯在去参加活动的地铁、公交上，看pitch商业文章、看知乎新闻，现在完全可以用玩游戏取代）</p>
+<p>晚上，我浪费了些时间，想在云服务器上安装open claw，弄了一阵子没弄出来，担心会损坏之前部署的机场功能，所以放弃。AI训练营的内容也就没怎么看完，明天再看吧。然后就是转到了Qclaw上，我发现这个工具挺好的，所以之后几天先折腾吧，毕竟每天4000w的token不用白不用。</p>
+<p>再之后，看了两篇挺有价值的长视频。一个是关于诺贝尔经济学奖的，一个是货币的纪录片第一集。经济学奖的内容，首先探讨了马尔萨斯陷阱，大致就是人口曲线和食物曲线的相交，是较为原始的解读。中间出现了一个经济学家，证明了马尔萨斯陷阱是错误的，说技术进步可以突破这个陷阱。然后这次经济学奖颁发的就是进一步说明为什么技术进步能够突破这个陷阱。（我写的过程中，发现自己完全没理解透这个视频，在思考要不要重新看一遍）。纪录片《货币》第一集，我又记住多少呢？老实说并没有多少，但是至少让我意识到：货币交易其实本质很简单，就是价值交易。其它的各种商业模式、企业模式、产业集群都只是其中的衍生品，我并不需要都了解，了解对我也没太多的帮助。例如，体育产业、房地产、期货市场，刚开始都是很简单的一个点，然后慢慢衍生出类似二级市场、相关服务市场等内容，我当时很好奇，为什么有些书推荐我看微观经济学，而非宏观经济学，现在忽然意识到宏观经济学是从微观经济学出来的，微观经济学是最初的那个“点”，能让我更好的理解经济、理解金融、理解商业。</p>
+<hr>
+<p>最后，再说说我的计划：**每天观看一集纪录片，并写博客记录我对当前学习内容的思考和感悟。**目前暂定的纪录片是《货币》，央视出品，豆瓣评分一般，但是依旧值得看。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>感谢小伙伴们push我前进</title>
+    <url>/2026/06/09/%E6%84%9F%E8%B0%A2%E5%B0%8F%E4%BC%99%E4%BC%B4%E4%BB%ACpush%E6%88%91%E5%89%8D%E8%BF%9B/</url>
+    <content><![CDATA[<p>其实说再多，不行动的话生活不会发生改变。但我与过去不一样在于，认识了一群互相分享内容的小伙伴，他们不是单纯发内容给我，还要求我进行反馈，这样push我行动、思考、输出。</p>
+<p>现在我边听小雇app的直播，边写这篇博客。在听的直播很有用，讲的内容是自媒体的整个系统化方案，干货满满。</p>
+<img src="https://blogphoto.planetgis.cn/PicGo/2026-06-09-image-20260609211733882.png" alt="小雇" style="zoom:80%;" />]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>思考之后该做什么</title>
+    <url>/2026/07/21/%E6%80%9D%E8%80%83%E4%B9%8B%E5%90%8E%E8%AF%A5%E5%81%9A%E4%BB%80%E4%B9%88/</url>
+    <content><![CDATA[<p>这段时间，终于是从番茄小说创作的热情中出来了，然后进入对公众号内容搬运上，刚对搬运到知乎上头，想不到检测出AI然后禁言7天。算了，只搬运到博客吧，我的博客目前每天观看人数挺多的其实。但我隐约觉察到博客更多适合攻略、教程类文章，像地理科普的点击率其实不高。另外，我将地图作品上传博客了，应该也能带来另一波流量。</p>
+<p>创业其实是暂缓了的，但我还在时不时思考怎么赚钱。输入其实也是暂停了的。有时候我都不知道一天天是怎么过去的，啥也没做就消失了。我打算打零工了，先把每个月的生活费赚到手。</p>
+<p>我这个人，确实如《稀缺》中所呈现的状态，当面临资金压力时，各方面的表现都挺差的。没能提升自己，反倒焦虑开始病急乱投医了。赚到钱又可能盲目自信，总之问题很多。</p>
+<hr>
+<p>说实话，我很不认可自己现在的生活，我鄙夷、我不喜欢。但我要做什么来改变这些事情呢？不知道，我先去倒个垃圾。</p>
+<hr>
+<p>我的脑子，每天想的事情很局限，我能感受出来。毫无乐趣。睁眼闭眼都是这些“无解”的事情，生活有什么意思呢。要如何破局？Emmm……要如何破局？不能靠阅读、不能靠观影、不能靠沉浸于创作、不能靠参加活动、不能靠刷手机、不能靠聊天…那么该靠什么呢？靠自己？</p>
+<p>开始瞎逼逼。在成都时候，我每天都去成都天府新区的图书馆“假装学习”，由于没有反馈机制和评审机制，所以完全不知道自己学得怎么样。我当时的学习模式，依旧是那种跟随感觉，胡吃海塞，期待某天能顿悟的那类。这种事情，放到现在依旧有教训意义，也就是说假使我今天开始每天去图书馆学习，但是学什么呢？学到什么程度呢？完全就是一头雾水。想靠着行为本身来缓解焦虑，很无意义。</p>
+<p>我要找到焦虑的源头。我想，可能是需要找到一种切实可行的盈利模式，然后能够实现收支平衡，我的现状以及独立思考能力才有可能恢复。不然，我只能是先去打零工养活自己。因为整体无所事事完全无济于事。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我未来的努力方向，以及对硅谷人的模仿</title>
+    <url>/2026/05/30/%E6%88%91%E6%9C%AA%E6%9D%A5%E7%9A%84%E5%8A%AA%E5%8A%9B%E6%96%B9%E5%90%91%EF%BC%8C%E4%BB%A5%E5%8F%8A%E5%AF%B9%E7%A1%85%E8%B0%B7%E4%BA%BA%E7%9A%84%E6%A8%A1%E4%BB%BF/</url>
+    <content><![CDATA[<p>当我后知后觉，发现自己已经身处深圳科技圈子之中时，恍惚间有种软件时代打入硅谷圈子的错觉。而如今的时代，是AI硬件的时代；且全球科技集中在双湾区——中国大湾区and美国硅谷湾区。</p>
+<hr>
+<p>为此，我需要在有限的时间内，在核心圈子内打出知名度。具体操作暂且不论，但是如何提升自己的掌控权我还是有的。因此以下是我对自己的要求与安排：</p>
+<blockquote>
+<p>1.学习英语还是必须的，我已经有预感我能通过创业以及声望，被邀请去硅谷参加活动；</p>
+<p>2.我要制作出一些能出圈的<strong>产品</strong>来证明自己的能力；</p>
+<p>3.我要吸收科技圈的大量信息，丰富知识库；</p>
+<p>4.学习创业相关的各种事情，包括财商、领导力、判断力、沟通能力等；</p>
+<p>5.摄影and电影，以及参加展览，是我通往艺术与自我内心的自留地；</p>
+<p>6.DO NOT 浪费时间玩手机。</p>
+</blockquote>
+<p>好了，我要重新培养习惯，然后坚持下去了。PS：你想进入一个圈子的最好办法，就是多参加圈子内部举办的活动，并且积极认识新朋友，这样慢慢的你将认识圈子内的大部分人。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>思考培养个人特质这一块</title>
+    <url>/2026/06/04/%E6%80%9D%E8%80%83%E5%9F%B9%E5%85%BB%E4%B8%AA%E4%BA%BA%E7%89%B9%E8%B4%A8%E8%BF%99%E4%B8%80%E5%9D%97/</url>
+    <content><![CDATA[<p>在听Pitch的AI空中路演，有些想法。</p>
+<p>第一个路演，是解决用户与Agent之间高效沟通理解的。给我感觉是可以培养自己的官方表现力</p>
+<p>第二个路演，他们是针对马这个小众赛道，我看他们的优势是创始人群体的背景都很好。给我的启发就是，我确实需要一些成绩来给个人简历背书。投资人给的建议是，可以关注宠物保险赛道，解决用户和保险业之间针对宠物身份识别的新人问题。说是解决任何角色之间的信任问题，都挺值得投入的。</p>
+<p>第三个路演，是关于企业Agent的。对我而言较为普通，就只是单纯自然语言——Agent(MCP)——执行功能。</p>
+<p>第四个路演，是关于AIGP。AIGC解决内容产生力，AIGP解决商品落地生产力。</p>
+<hr>
+<p>我在想，就我个人而言，我会先从软件入手进行创业，因此并不需要就拉融资这个路线来进行个人能力的锻炼提升。软件开发，面向用户，因此盈利是面向互联网用户的订阅制。SO我当前的思考应该是专注于洞察用户需求，通过设计冲刺来开发MVP产品，进行测试并实现盈利。通过反复几个项目，来积累创业经验。直至自觉足够进军软硬结合的领域。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>提升解决问题的能力，而非假装努力</title>
+    <url>/2026/07/24/%E6%8F%90%E5%8D%87%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%E7%9A%84%E8%83%BD%E5%8A%9B%EF%BC%8C%E8%80%8C%E9%9D%9E%E5%81%87%E8%A3%85%E5%8A%AA%E5%8A%9B/</url>
+    <content><![CDATA[<p>说实在的，我做了很多在别人看来很优秀的事情。可能当下我也会这么认为，但是新的困难出现，我又会贬低自己。我刚才打开了自己花差不多一周时间开发的摄影网站，竟然毫无自豪感，只觉得“又如何”呢。这种心态当然需要改变，我前几天阅读的书《一生的旅程》中，已经给我启发了，我需要给自己更多的认可才是。</p>
+<p>说说标题，我目前的问题就是：遇到问题，第一动作并不是思考如何解决问题，而是开始收集各种信息进行阅读，我妄图用信息轰炸自己的大脑，达到灵感爆发的时刻。但这无疑是痴人说梦，还浪费时间精力。遇到问题，我应该第一时间琢磨如何用有限的资源去解决问题，如果解决不了，才去学习、收集资讯。</p>
+<p>如何保证有限的资源是否匹配、能够解决问题？那就要对自己有清晰的认知。这也是为什么我要对我的过去进行重新审视、评估。也就是说，我的每日思考内容，除了“思考解决问题”外，还有“思考自己的过去，了解当下的能力几何”。</p>
+<p>再说说如何遇到问题，这就需要我先提出有价值的问题。如何才能做到呢？需要刻意练习。所以，每日思考内容，还要加上“对提出问题”的思维训练。</p>
+<hr>
+<p>过去的毛病出在哪儿？就是遇到问题，时常会逃避问题；以及需要必须面对的问题，我会下意识的开始先学习，“知己知彼，百战不殆”的毛病是我将其当成全部了，什么时候出战呢？没有。至于光总结，不温故，那就是另外需要想的事情了。</p>
+<hr>
+<p>现在播放的背景音乐是《茶花开了》，给我的感觉是：哪怕我再不堪，但我还是要尊重自己的。我要对外呈现出自尊自爱，还要有故事。对自己负责，虽然知道自己有很多毛病，但是没必要自惭形秽。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>拿着相机闲逛，思考我之后的计划</title>
+    <url>/2026/04/09/%E6%8B%BF%E7%9D%80%E7%9B%B8%E6%9C%BA%E9%97%B2%E9%80%9B%EF%BC%8C%E6%80%9D%E8%80%83%E6%88%91%E4%B9%8B%E5%90%8E%E7%9A%84%E8%AE%A1%E5%88%92/</url>
+    <content><![CDATA[<p>这几天，依旧没有调整好状态。对地理科普文章的创作没有动力，也没有阅读的兴趣，更多时候是拿着手机漫无目的地刷着，然后玩手游到天亮再睡。</p>
+<hr>
+<p>今天，拿着相机在龙泉别墅区闲逛，听着河图的歌。昨晚玩《重建生存营地》到通宵了，但玩的过程中一直听着河图的歌，唤起我过去对人生的认知——当下生活是偏离我自己认可的方向的，但我似乎在当晚参悟了努力的指针。河图歌曲中的人，总有着功成名就的梦想，而我尝试过躺平，却发觉内心也有种“野心”，幻想着功成名就。现在的我 和 过去的我不一样的点在于，曾经我不知道怎么努力，没有能力努力，现在我有时间、有方法、有能力去实现所谓“功成名就”的理想。</p>
+<p>今天收到一个好消息，TED的面试、笔试都通过了。运营组邀请我周日去参加小组宴会。听说我会摄影，还问我有没有想法参加活动拍摄，我当然求之不得。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>打零工VS训练营，如何让自己能力最大化？</title>
+    <url>/2026/05/31/%E6%89%93%E9%9B%B6%E5%B7%A5VS%E8%AE%AD%E7%BB%83%E8%90%A5%EF%BC%8C%E5%A6%82%E4%BD%95%E8%AE%A9%E8%87%AA%E5%B7%B1%E8%83%BD%E5%8A%9B%E6%9C%80%E5%A4%A7%E5%8C%96%EF%BC%9F/</url>
+    <content><![CDATA[<p>在微信朋友圈，看到一个打零工的信息，是一个自由职业者的朋友。我浏览了软件一圈，是出卖劳动力的平台，时薪21元左右。让我忽然犹豫——真正缺钱时，这个软件确实能救命。但是在获得外部资金支持的情况下，是否将时间放在<strong>AI训练营or产品研发or阅读学习</strong>上，更能将自我能力最大化？</p>
+<hr>
+<p>站在理性的角度上，无疑后者是最好的选择。不情愿可能是来自于自己这段时间的状态，即意识到你再怎么提升自我，似乎发挥的作用有限（我将其认为是暂时的短时，缺乏前瞻性的表现），如果纠正这点，我会选择重新投入学习的怀抱。</p>
+<p>说是创业期，但在我看来就是训练对自我的认知，学习如何掌控自己的生活。那么，如何纠正当前的缺乏远见的认知偏差呢？我能想到的是，重新对其赋予意义。也就是说，认可阅读的作用、训练营的作用、研发产品的作用、锻炼身体的作用、发呆的作用…以及，自我的作用。</p>
+<p>创业为什么艰难？商业游戏、金钱游戏本身规则的残酷之外，更重要的一部分是自我的攻略。需要对自己的优劣势有准确的判断，然后将时间和注意力投入到对自我能力的训练上来，然后精进——毫无疑问，任何创业者不可能一开始就是优秀的创业者，总要经过一定的历练。而历练除了想无头苍蝇盲目试错外，还能是有条理、有规划、有针对性训练的自我提升。按照朝着心流的方向走，我需要在定下方案以及赋予意义之后，获取一定的反馈，对行为进行微调。SO，博客平台将承担起记录与提醒的功能。未来我的更多尝试以及心理分析，将会在博客平台一 一被记录。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>明码标价的商品，冷酷无情的世界，如何自处？</title>
+    <url>/2026/05/16/%E6%98%8E%E7%A0%81%E6%A0%87%E4%BB%B7%E7%9A%84%E5%95%86%E5%93%81%EF%BC%8C%E5%86%B7%E9%85%B7%E6%97%A0%E6%83%85%E7%9A%84%E4%B8%96%E7%95%8C%EF%BC%8C%E5%A6%82%E4%BD%95%E8%87%AA%E5%A4%84%EF%BC%9F/</url>
+    <content><![CDATA[<p>由于作息不规律，我晚上8点困得实在不行，睡一觉到凌晨1点醒来，焦虑。听最新一期《不开玩笑》，感受到娱乐大众的无趣，其本质依旧是商业利益的追求，套上服务人类用于自我感动的外壳。一种萨特小说《恶心》的虚无感席卷着我，匆匆忙忙关闭播客。随手拿起身旁的《地下室手记》，翻开读了几页，愚蠢的人类，迎合社会的“自我改造”，无法认清真正的自我。太真实了。</p>
+<hr>
+<p>我在说什么？我在让脑中的各种思想进行碰撞，我在学习总结出一套自己的哲学观，在剖析、认知自我的过程中。</p>
+<p>我看到了明码标价的商业社会，直白点，资本主义。最恶心的莫过于，将自己商品化、明码标价，堂而皇之的成为了大众追捧的“圣经”。我前几个月，倒是很相信这一套叙事，其目的当然是以商业盈利为考量。纵观整个社会，对人的评价就是将个人进行商品化，从能力、价值将人进行评价、出售——这导致了许多人开始将自己当作一件商品进行“培养”，至于真实的自我？去TM的，都活不下去了，真实的自我值几个钱？</p>
+<p>我眼中的真实自我值几个钱呢？我先明确，我在这里讨论的自我，并非所谓野性、感性这种人类的不经社会约束的“真实”，而是对自己真实的评价，并坦然接受自我的“真实”。可悲的是，大部分人在将自己商品化的道路上毫无疑问是失败的，偶然的幸运儿在网络上的分享，会让更多somebody前赴后继，最终是高不成低不就，既失去了自我，又没上牌桌。</p>
+<p>这是一场金钱游戏，往大了说，这是一场对全体人类的社会化实验。而你我，只缘身在此山中，一生净是糊涂账，不明不白过一生。</p>
+<blockquote>
+<p>如何自处？</p>
+</blockquote>
+<p>既然是一场游戏，一场实验，就会有一定的规则，有一定的目的。了解规则、不断练习、寻找突破口才能完成游戏；实验终会结束，不要将自己定位为长期实验对象，而要将自己定位为短暂参与者，相信终有一天会离开，千万别沉迷其中，忘了“真实世界”。</p>
+<p>这场金钱追逐的游戏中，幸运儿们侃侃而谈自己的成功诀窍，在运气下他们获得了金钱，然后将这故事打包售卖获得声望——合格的游戏玩家，为宣传游戏起到了重要作用。做到这份上的玩家，会舍得下牌桌？会舍得放下游戏，功成身退？纳瓦尔做到了吗？</p>
+<p>至于社会这个大型试验场，同样是有一套运行规则。如果说金钱游戏的最终目标是赢钱跑路，社会游戏则是条条大路通罗马，而每个人心中的罗马不尽相同。但总绕不开一个词——认可（当下并没有想到很好的替代词）。你是追求社会对你的认可，还是追求自我的认可，其实就是向外or向内追寻本心。为什么会活得痛苦呢？游戏规则不都很明确吗？社会认可的价值无非是<strong>合群</strong>，自我认可的价值无非是**（没想到什么词）。找准在社会中的定位，然后通过练习到达那个位置，这个实验就算成功一半；认识真正的自我，最终实现老子的自洽，功德最终圆满。</p>
+<p><strong>其实还能延展出很多内容，但是在这里先停下，说说我自己。</strong></p>
+<p>金钱游戏没有强制性，你在老鼠转盘、慢车道还是快车道上无所谓，一切都是看个人意愿。许多人终其一生，向往快车道的人生，却不了解金钱游戏的规则，所以无法更换赛道。就我个人而言，我看不上用时间、体力劳动换金钱的老鼠转盘rat race —— 一种不用过多思考，单靠基础操作即可做到的模式。但快车道的规则，过于抽象，不容易领悟。但在深圳这段时间，让我弄明白一点：快车道不卡等级，哪怕你是0级玩家，没有技能、没有社会认可度，只要你掌握了快车道规则，同样能在快车道游刃有余。</p>
+<p>社会实验则具有一定约束力。道德与法律的约束是一种软性约束，大部分人会在避免社会性死亡的前提下，走各自奇奇怪怪的道路。我其实很认可一个朋友Aris的人生观：这世界就是一个地球Online游戏。社会实践的个人内省部分，我并没有多深刻的见解，仅能对社会本身做出自己的判断。社会实验本身操作相对简单，实践、产生经历、得到反馈、总结经验、优化动作，下一次实践。需要注意的是，社会对不同人的要求是不同的，没必要强迫自己成为某一类型的人，讨厌权谋就不要强迫自己成为政治家、不善言辞就不要妄想成为演说家（你又不是国王，没有演讲的需求）。找到自己的位置，然后做这个位置该做的事。</p>
+<p>难点在于，很多时候金钱游戏、社会实验，你中有我我中有你。大家看到的只是一团乱麻，理不清，只能像无头苍蝇一样盲目乱飞，或者摸着石头过河，将个人的人生活成了大型模仿秀。</p>
+<p>我所能做的，是摸清金钱游戏、社会实验的规则，然后在规则内通关游戏、完成实验。支线任务，如结婚生子，全看个人意愿。还有最后一点，学会找乐子，在游戏中，去寻找能让自己开心的事情，让它贯穿整个游戏过程，这个游戏也算是不虚此行了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>机会从哪儿来？成长从何而来？我要如何把握机遇？</title>
+    <url>/2026/05/26/%E6%9C%BA%E4%BC%9A%E4%BB%8E%E5%93%AA%E5%84%BF%E6%9D%A5%EF%BC%9F%E6%88%90%E9%95%BF%E4%BB%8E%E4%BD%95%E8%80%8C%E6%9D%A5%EF%BC%9F%E6%88%91%E8%A6%81%E5%A6%82%E4%BD%95%E6%8A%8A%E6%8F%A1%E6%9C%BA%E9%81%87%EF%BC%9F/</url>
+    <content><![CDATA[<p>机会，来自于社交；成长，从挑战舒适圈出发。我要如何把握机遇？——克服拖延症，强化执行力。</p>
+<p>这其实就是克服弱点，我拖延、好犹豫，所以进展缓慢。但我似乎已经有足够的能力去创业、去融资、去实现经济目标了。所以，我现在写下这篇博客，目的就是敦促自己 “ just do it ”，我并不一定是没有能力完成，只是我内心觉得自己不行所以抗拒。剪视频也是、GIS研发也是、创业也是。</p>
+<p>好了，如何克服这个弱点呢？我计划采用很简单的方法——先做个10分钟，不抗拒则坚持到1小时，直至当天倦怠；第二天反复。说到底，还是内心恐惧。</p>
+<hr>
+<p>以及，我仍旧需要学习金融知识、掌握创业技能、提升个人素养（文学名著）、提升个人能力（网课）…加油吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>未来的流量，在AI软硬件还是AI视频？</title>
+    <url>/2026/06/10/%E6%9C%AA%E6%9D%A5%E7%9A%84%E6%B5%81%E9%87%8F%EF%BC%8C%E5%9C%A8AI%E8%BD%AF%E7%A1%AC%E4%BB%B6%E8%BF%98%E6%98%AFAI%E8%A7%86%E9%A2%91%EF%BC%9F/</url>
+    <content><![CDATA[<p>在看WaytoAGI的最新一期训练营，让我不禁思考，未来的流量是在AI软硬件还是AI视频呢？作为一个创业者，应该从哪个领域进入比较好？</p>
+<p>站在一个消费者的视角，娱乐比工作更吸引人。因此，无疑AI视频创作的受众要大于AI工具的开发。</p>
+<p>我又开始犹豫是否要购买一台MacBook Pro M1，将近3000块。但我现在这台戴尔笔记本电脑足够我进行AI影视创作，倒不如等我靠这个技能赚到钱后再买一台电脑。</p>
+<hr>
+<p>另外，我注意到自己的一个学习习惯。我发现如果输入的内容是强操作性的，我能很快就落地，并且开始思考如何进行商业化；如果输入的内容是纯思考性的、感受性的，那么会有很大概率消失在我的记忆深处。</p>
+<p>结合当下我的处境，我最好选择强操作性的教程进行学习，然后我从商业性的角度思考如何将这个能力、成果进行商业转化。</p>
+<hr>
+<p>计划：大量阅读AI创业相关新闻、学习AI技能，进行AI创作与开发。不过度玩手机、刷视频；要做生产者，不做消费者。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>板牙2026年线上活动记录</title>
+    <url>/2026/03/11/%E6%9D%BF%E7%89%992026%E5%B9%B4%E7%BA%BF%E4%B8%8A%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95/</url>
+    <content><![CDATA[<p>线上活动分为这么几类：Pitch社区空中茶话会、WaytoAGI训练营（第五期）、其它课程。这篇文章下面将会按照这么几个板块进行记录。</p>
+<h1 id="Pitch社区空中茶话会"><a href="#Pitch社区空中茶话会" class="headerlink" title="Pitch社区空中茶话会"></a>Pitch社区空中茶话会</h1><ol>
+<li><a href="https://blog.planetcatcher.cn/2026/03/12/Pitch%E7%A4%BE%E5%8C%BA%E7%A9%BA%E4%B8%AD%E8%8C%B6%E8%AF%9D%E4%BC%9A%EF%BC%9A%E4%BB%8E0%E5%88%B0%E5%8D%83%E4%B8%87%EF%BC%8C%E8%81%8A%E8%81%8AEtsy%E5%87%BA%E5%8D%95%E8%BF%99%E4%BB%B6%E4%BA%8B/">Pitch社区空中茶话会：从0到千万，聊聊Etsy出单这件事 | 板牙的个人博客</a></li>
+<li><a href="https://blog.planetcatcher.cn/2026/03/26/Pitch%E7%A4%BE%E5%8C%BA%E7%A9%BA%E4%B8%AD%E8%8C%B6%E8%AF%9D%E4%BC%9A%EF%BC%9A%E9%93%B6%E5%8F%91%E7%BB%8F%E6%B5%8E%E5%95%86%E6%9C%BA%E6%8B%86%E8%A7%A3%EF%BC%8C%E5%85%BB%E8%80%81%E5%85%BB%E6%8A%A4%E3%80%81%E9%80%80%E4%BC%91%E4%BF%B1%E4%B9%90%E9%83%A8/">Pitch社区空中茶话会：银发经济商机拆解，养老养护、退休俱乐部 | 板牙的个人博客</a></li>
+<li></li>
+</ol>
+]]></content>
+      <categories>
+        <category>年度总结</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>线上活动</tag>
+        <tag>年度总结</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>板牙2026年阅读书单</title>
+    <url>/2026/03/11/%E6%9D%BF%E7%89%992026%E5%B9%B4%E9%98%85%E8%AF%BB%E4%B9%A6%E5%8D%95/</url>
+    <content><![CDATA[<p>我意识到，应该对我的生活进行记录。因此我打算将“阅读书单”、“已观电影”、“演讲访谈”、“线上活动”、“线下活动”，都做成一篇文章合集，按照月份进行整理。因此，我会在例如本篇文章中，不断添加阅读过的书籍的心得，是为“<strong>板牙2026年阅读书单</strong>”。</p>
+<hr>
+<h1 id="3月"><a href="#3月" class="headerlink" title="3月"></a>3月</h1><ol>
+<li><a href="https://blog.planetcatcher.cn/2026/03/16/%E3%80%8A%E9%98%85%E5%90%8E%E5%8D%B3%E7%84%9A%EF%BC%9ASnapChat%E4%BC%A0%E3%80%8B/">《阅后即焚：SnapChat传》 | 板牙的个人博客</a></li>
+<li><a href="https://blog.planetcatcher.cn/2026/03/20/%E3%80%8A%E5%A5%A5%E5%B0%94%E7%89%B9%E6%9B%BC%E4%BC%A0%E3%80%8B/">《奥尔特曼传》 | 板牙的个人博客</a></li>
+<li><a href="https://blog.planetcatcher.cn/2026/03/24/%E3%80%8A%E9%BB%84%E4%BB%81%E5%8B%8B%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B9%8B%E8%8A%AF%E3%80%8B/">《黄仁勋：英伟达之芯》 | 板牙的个人博客</a></li>
+<li><a href="https://blog.planetcatcher.cn/2026/03/25/%E3%80%8A%E5%B0%8F%E7%8B%97%E9%92%B1%E9%92%B1%E3%80%8B/">《小狗钱钱》 | 板牙的个人博客</a></li>
+</ol>
+]]></content>
+      <categories>
+        <category>年度总结</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>阅读</tag>
+        <tag>年度总结</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>是否可以靠开发工具赚钱</title>
+    <url>/2026/06/24/%E6%98%AF%E5%90%A6%E5%8F%AF%E4%BB%A5%E9%9D%A0%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E8%B5%9A%E9%92%B1/</url>
+    <content><![CDATA[<p>我看了一下谷歌分析：GIS数据转换工具，每日使用量是30+；地理博客每日浏览量也是20+。地理整个赛道，我仅做了整个流程中的一个小工具，在没有任何宣传的情况下，能做到每日30+的使用量，这让我不禁思考如果我做的市场是更大的（例如自媒体领域、金融领域），哪怕仅作其中一个小板块（非聚合平台），似乎也能养活自己。英文版的更是这样，接入谷歌广告，每天1000+的浏览量也够生活费了。</p>
+<p>另外，我还可以考虑用更便捷的方式去生成地理科普视频，然后上传YouTube赚钱。AI影视也能赚钱，只要我降低生成视频的质量即可。也就是说，我没必要现在就绑定创业这条传统道路，去参加黑客松、去参加创业营、去路演曝光、去找投资人拉融资…我完全可以靠着软件小工具实现收支平衡。未来肯定是软硬结合的天下，所以当下我可以说是在布局这个赛道，但没必要立马投入太多精力。</p>
+<p>对于vibe coding，我现在当然能做很多不同风格、类型、功能的小网站，但也仅限于尝试vibe coding的边界以及扩展自身能力。真正能赚钱的小网站还是需要进行很多钻研、分析和运营的。</p>
+<hr>
+<p>我的脑子理解能力很强、分析能力很强，但学习能力似乎看状态，如果进入心流状态也是很强的。作为对自身能力有清晰认知的人，日常无聊我会选择好好利用自己的大脑去思考、分析，琢磨赚钱与如何在社会立足。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>欢迎来到我的个人博客</title>
+    <url>/2026/03/02/%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</url>
+    <content><![CDATA[<hr>
+<h1 id="写在前面"><a href="#写在前面" class="headerlink" title="写在前面"></a>写在前面</h1><p><strong>博客</strong>，这是个在我看来上个世代的词汇。在我真正接触互联网之后，经历了<strong>微博时代</strong>、<strong>公众号时代</strong>，而当下是<strong>短视频</strong>的时代。我运气很好，在没有看明白这个整体趋势之前，用<font color="orang"><strong>那山那海那座城</strong></font>的账号在公众号发布地理科普的文章，收获了不少粉丝，并且还实现了盈利。</p>
+<span id="more"></span>
+
+<blockquote>
+<p>公众号：那山那海那座城</p>
+</blockquote>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-08-%E5%85%AC%E4%BC%97%E5%8F%B7.jpg"></p>
+<p>那是2025年初，我开始陆陆续续写地理科普的文章。其实刚开始我是在小红书（<strong>星球小捕手</strong>）上发表个人自制地图，经朋友推荐以及评论区有人建议，可以写关于自制地图的地理分析文章，才开始注册了账号。</p>
+<p>一开始，确实没有多少浏览量。什么时候爆发的呢？是在我结束长沙三个月的旅居生活，自驾回到老家的过程中，我的智能手表频繁弹出<strong>公众号助手</strong>的提醒消息，点赞、喜欢、评论…通知都来了。当天浏览量破万。随后便是真正开始了自媒体的生活。</p>
+<p>既然开始吃自媒体这碗饭，自然不少关注自媒体圈的内容，也开始阅读到关于<strong>一人公司（OPC）</strong>、<strong>自由职业者（freelancer）</strong>、<strong>数字游民</strong>相关的文章。渐渐的，发现公众号原来已经是一个<font color="red"><strong>夕阳产业</strong></font>，除了为自己竟然赶上末班车，靠着公众号养活自己的庆幸之外，更多是对未来的担忧。这时候，我才真正正视这个短视频时代，已然身处其中的时代。</p>
+<p>毫无疑问，短视频依旧会是未来几年内主流的呈现方式，大把流量仍会聚集在此。前段时间听罗永浩的播客（罗永浩的十字路口），有句话很值得思考：</p>
+<blockquote>
+<p>海外的视频平台流量高于图文、音频，国内的视频流量占比更高（80%-90%）。</p>
+</blockquote>
+<p>大势所趋，很多人是跟风进入短视频创作平台，而我虽然迟钝，但在这个数据面前已经没有拒绝的理由了。我下一步计划肯定是进入视频领域，做地理科普类视频。</p>
+<h1 id="为什么创建博客？"><a href="#为什么创建博客？" class="headerlink" title="为什么创建博客？"></a>为什么创建博客？</h1><p><img src="https://blogphoto.planetgis.cn/PicGo/2026-03-08-blog.jpg"></p>
+<p>既然短视频仍旧是未来的主流，公众号都没落了，那为什么我还要开启创建一个似乎是上个世纪的博客平台呢？其实理由也是很简单：<font color="red"><strong>记录</strong></font>。</p>
+<p>短视频平台经过几年的发展，成了当今大伙每天花费时间最长的平台。2026年，随着vibe coding等一众AI功能的起飞，可以预见未来会有更多会被颠覆的东西。前段时间，阅读<a href="https://blog.samaltman.com/">Sam Alteman的博客</a>，这位open AI的创始人写的文章，让我有种奇怪的错觉：AI时代，个人思想将会是人类最宝贵的东西，而承接人类思想的博客平台将会是人类的自留地。</p>
+<p>当然，有很多平台能承接人类的思想，人类思想也有很多种表现形式：文字、图片、声音、视频、装置艺术。播客在海外兴起很多年了，这两年才渐渐在中国起来。我是小宇宙播客的忠实用户，每天必听。那我为什么还是选择了博客，而不是播客呢？<strong>同样是个人内容的输出，文字会安静很多</strong>。</p>
+<h1 id="如何面的未来？"><a href="#如何面的未来？" class="headerlink" title="如何面的未来？"></a>如何面的未来？</h1><p>很多人面对未来，特别这个日新月异的时代，会特别恐慌。我身边的大部分人，则是较为麻木、事不关己的态度活着。而我却很兴奋，我会积极拥抱这个多变的时代，我拥抱AI，我学习很多AI的技能，我用AI来开发工具、网站，用AI来制作AI agent智能助理，我甚至开始用AI来创业。这个时代，是一人公司的时代，AI是一人公司最好的助力。一个碳基生命CEO，加上十几个硅基生命员工，能创造一家千万市值的公司。软件时代，提供给年轻人巨大的杠杆，让许多人实现财富自由。当今的AI时代，同样能让我们这一批年轻人，撬动杠杆，实现财富自由与个人价值。</p>
+<p><em>至此，未来已来。</em></p>
+]]></content>
+      <categories>
+        <category>社会思考</category>
+      </categories>
+      <tags>
+        <tag>社会思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>板牙2026年线下活动记录</title>
+    <url>/2026/03/16/%E6%9D%BF%E7%89%992026%E5%B9%B4%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8%E8%AE%B0%E5%BD%95/</url>
+    <content><![CDATA[<p>这篇文章是对我2026年参加的线下活动以链接的形式进行整理。按照时间顺序进行排列。</p>
+<ul>
+<li>2026-03-19 周四 <a href="https://blog.planetcatcher.cn/2026/03/20/[%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8]2026%E6%99%BA%E8%83%BD%E7%A1%AC%E4%BB%B6%E5%87%BA%E6%B5%B7%E8%81%9A%E4%BC%9A/">【线下活动】2026智能硬件出海聚会 | 板牙的个人博客</a></li>
+<li>2026-03-28 周六 【线下活动】一人公司+AI做跨境电商</li>
+</ul>
+]]></content>
+      <categories>
+        <category>年度总结</category>
+      </categories>
+      <tags>
+        <tag>2026年</tag>
+        <tag>线下活动</tag>
+        <tag>年度总结</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>清除干扰的情绪，恢复冷静的判断与执行能力</title>
+    <url>/2026/10/07/%E6%B8%85%E9%99%A4%E5%B9%B2%E6%89%B0%E7%9A%84%E6%83%85%E7%BB%AA%EF%BC%8C%E6%81%A2%E5%A4%8D%E5%86%B7%E9%9D%99%E7%9A%84%E5%88%A4%E6%96%AD%E4%B8%8E%E6%89%A7%E8%A1%8C%E8%83%BD%E5%8A%9B/</url>
+    <content><![CDATA[<p>我在将《超能陆战队》作为工作时的bgm，有一小段时间我开始反思当前工作、学习中的问题，意识到混乱的情绪十分干扰我的成长。。</p>
+<p>我的目标是高效的学习和创作，其它均该视为干扰。我每天的目标就是观察和思考，哪些地方是可以优化、提升的，然后重复重复、直到熟练。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>焦虑又毫无目标的一天</title>
+    <url>/2026/04/20/%E7%84%A6%E8%99%91%E5%8F%88%E6%AF%AB%E6%97%A0%E7%9B%AE%E6%A0%87%E7%9A%84%E4%B8%80%E5%A4%A9/</url>
+    <content><![CDATA[<p>今天，又是焦虑且毫无目标的一天。我加入了AttraX黑客松的志愿者，我很明白加入各种活动的目的是提升自己的实践经验，但是除此之外，我的生活本身正逐渐变得无目标。</p>
+<p>钱，这个问题一直围绕着我，我的想法也围绕着是否坚持思考B象限的内容or重新找一份工作老老实实上班。我知道目前的资金还够自己撑一个月，但是我焦虑的点还是——虽然看了这么多创业的书，但不得其法，不知道如何发掘痛点、觉察需求。我也知道无论如何，该坚持的行为、习惯还是要坚持，但焦虑一直围绕着我，自我怀疑，无可奈何。</p>
+<p>阅读无法投入，仅能每天一章节缓慢推进；创作毫无动力，已经十几天没有动作了；生活也是一团糟，感觉自己在荒废时间；能力毫无长进。</p>
+<hr>
+<p>是因为长时间没有创作、不进行输出，所以我才焦虑的吗？是因为没有行动，所以我才焦虑的吗？不清楚，但我可以尝试改变，重新回归创作日常吧。</p>
+<p>重新创作，重新学习新内容。在看硅谷101的内容，是关于airbnb的创始人访谈，边看边思考。渐渐的，我忽然意识到为什么我这段时间状态很差——因为我线下见到很多有能力的人，对比下来我能力很差，所以我自惭形秽了。这似乎能解释为什么是这段时间，我开始自我怀疑。但我知道，为了应付未来更大的挑战，现在是我为数不多可以积累知识、能力的空闲时期，所以我要重新安排自己的日程。</p>
+<p>目前本周计划：</p>
+<blockquote>
+<p>1.不刷B站，仅看已经下载好的商业访谈内容；</p>
+<p>2.接着阅读商业书籍、传记；</p>
+<p>3.坚持创作公众号内容，继续尝试地理科普视频创作；</p>
+<p>4.坚持英语学习，刷PTE、阅读英语文章、做笔记；</p>
+</blockquote>
+<p>对的，确实是有可能因为很长时间没有接触过厉害的人，所以下意识自惭形秽。我需要改变思想，从自卑变为积极向他们学习，一点一点模仿他们并给自己认可的反馈。</p>
+<p>这也让我意识到，我的博客内容，应该减少抱怨，多往积极方面去思考，寻找解决问题的办法，而不是困在问题之中郁郁寡欢。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>玩《芯片大亨》手游的碎碎念</title>
+    <url>/2026/04/06/%E7%8E%A9%E3%80%8A%E8%8A%AF%E7%89%87%E5%A4%A7%E4%BA%A8%E3%80%8B%E6%89%8B%E6%B8%B8%E7%9A%84%E7%A2%8E%E7%A2%8E%E5%BF%B5/</url>
+    <content><![CDATA[<p>一开始，是想玩电脑端的商业游戏，来提升个人财商。但稍显麻烦，所以想到TapTap上有很多游戏，因此开始玩商业手游。《芯片大亨》这款手游算是第一个我正经玩、并且通关了的游戏，花了4个小时熬夜通关了。</p>
+<blockquote>
+<p>那么我从这款游戏中得到了什么启发或者感悟呢？</p>
+</blockquote>
+<p>首先，就是各种基础的芯片知识。例如DUV光刻机、EUV光刻机、HEUV光刻机，反正就是越来越厉害。以及制作芯片需要的材料，包括硅片、光刻胶、化学品等，接单和生产的时候需要考虑库存。接小公司的单子，赚不了多少钱；承接需要流片的项目，能够获得更高的利润，并且一单就能吃很长时间。</p>
+<p>至于商业方面，就是接商单——研发工艺——提升良率——扩大产能（工厂+设备）——赚钱。最终就是越做越大，<strong>何止财务自由，简直就是螺旋升天</strong>。但就个人而言，卡在了接商单上。我没有商业点子，因此根本没到通过宣传来接订单这一步。但我知道我之后选择的商业点子，必须是能扩大规模，且最终能成为一个系统，让我当甩手掌柜的那种。</p>
+<p>**总结：4个小时，刷手机很快结束，阅读差不多也就一本书1&#x2F;3的内容，所以尚可接受。**我依旧认为，接触更多的信息（非阅读这种单一信息源），能更好的将各种知识融会贯通，对我的帮助会更大。所以，多试试各种方法准没错儿。</p>
+<hr>
+<h1 id="2026-4-8-更新内容："><a href="#2026-4-8-更新内容：" class="headerlink" title="2026-4-8 更新内容："></a><strong>2026-4-8 更新内容：</strong></h1><p>现实情况下，你不可能从事多份不同行业的工作，然后学习行业内的知识，但是可以通过玩游戏模拟器来达到同样的效果。然后我和豆包聊了一会儿，发现这个想法是对的，但他给我的一个建议是，玩完一个游戏了之后，可以查找那个行业相关的真正的知识，然后了解一下真正的商业运作。因此我现在玩完《芯片大亨》之后，打算了解一下真实世界中芯片制造的SOP和相关信息。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>热闹过后，冷静思考未来方向</title>
+    <url>/2026/04/28/%E7%83%AD%E9%97%B9%E8%BF%87%E5%90%8E%EF%BC%8C%E5%86%B7%E9%9D%99%E6%80%9D%E8%80%83%E6%9C%AA%E6%9D%A5%E6%96%B9%E5%90%91/</url>
+    <content><![CDATA[<p>上一周，是丰富多彩的一周。我参加了AttraX的深圳黑客松志愿者团队，同时也成为了TEDxShenzhen的一员。收获很大，除了各种看到最新的资讯外，就是认识了一群优秀的小伙伴们。但我知道热闹过后，终会冷静下来。我需要重新调整生活节奏，继续学习、进步、成长。这篇文章就是在这样的背景下写出来的。</p>
+<hr>
+<p>首先，需要明确回归后的日常安排。</p>
+<blockquote>
+<p>1.地理博客需要重新每天更新3篇文章；</p>
+<p>2.重新每天阅读3h+书籍；</p>
+<p>3.练习英语口语，提升英语阅读能力（身边忽然多了好多优秀的人，需要向他们看齐）；</p>
+<p>4.需要继续公众号的创作，养活自己；</p>
+<p>5.空闲时间观看商业访谈、讲座；阅读pitch等商业文章；</p>
+<p>6.每天坚持锻炼身体；</p>
+<p>7.可以新增对创客内容的关注，提升自己的开发能力；</p>
+<p>8.我要让整个房间充满音乐；</p>
+</blockquote>
+<p>可能还有很多，但目前先定下这些。其实通过上周的活动，也让我渐渐认识了自己。我认识到自己的执行力原来这么好，以及我的交际能力还不错。我的人生也是像一个outlier，而这次的黑客松也像一个summer camp，给我留下了很美好的回忆。</p>
+<p>本周的安排，重在思考。我还报名了深圳科创学院的夏令营、AdcentureX2026年黑客松，期待回复。</p>
+<p>另外，隔壁的小姐姐要回老家一周，将顶楼的兔子交给我去养。所以本周还有一个任务，就是养兔子。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>看pitch的线上茶话会，关于制作爆款</title>
+    <url>/2026/07/30/%E7%9C%8Bpitch%E7%9A%84%E7%BA%BF%E4%B8%8A%E8%8C%B6%E8%AF%9D%E4%BC%9A%EF%BC%8C%E5%85%B3%E4%BA%8E%E5%88%B6%E4%BD%9C%E7%88%86%E6%AC%BE/</url>
+    <content><![CDATA[<blockquote>
+<p>说起来，与其毫无头绪，靠数量去博爆款，不如先研究方法论。</p>
+</blockquote>
+<p>利他性。标题给结果，可以用量化的数字。内容：结果前置，用钩子。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-30-image-20260730202834869.png" alt="钩子"></p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-30-image-20260730203007497.png" alt="资产卡片"></p>
+<p>还是要做矩阵账号？证明这内容能火之后，换语言、换国家、换人设，能衍生出很多爆款内容。</p>
+<p>封图也要讲究结构。所以也是可以交给AI去学习什么叫爆款的封图。说起来，琢磨这种“解题思路”，才是能保证“期末考试”拿高分的正确做法。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-30-image-20260730203535255.png" alt="封面"></p>
+<hr>
+<p>其实按这个说法，我目前公众号的内容，也可以将爆款的内容，想一些差异化的描述重新发一遍。当然不可否认坚持发内容是对的，但是学习、模仿爆款能让整个起号的路径大幅度压缩。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>看雷军的创业课程</title>
+    <url>/2026/07/06/%E7%9C%8B%E9%9B%B7%E5%86%9B%E7%9A%84%E5%88%9B%E4%B8%9A%E8%AF%BE%E7%A8%8B/</url>
+    <content><![CDATA[<p>在看小米的创业课程<a href="https://www.bilibili.com/video/BV1Ju4y1o7q8?p=9&vd_source=8bf44b84e046734fab6767e990fa80af">【雷军创业课：保姆级创业教程，创业者必看！】</a>，很有意思。讲了创业要go to big market，还要给公司起一个好名字。关于融资，你需要在创业前就给身边的朋友留下信任，证明你能做成事儿。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-07-06-image-20260706012248692.png" alt="雷军创业课"></p>
+<blockquote>
+<p>商业计划书BP没多大用，一个靠谱人的推荐和信用，在整个投资领域里面是决定性的东西。</p>
+</blockquote>
+<p>关于商业模式这一块，等我真正创业成功，需要跟投资者接触的时候，可以再翻出来看看。</p>
+<p>什么时候启动融资？当钱花到一半的时候。因为此时还有谈判筹码，不至于不融资明天就饿死。 </p>
+<blockquote>
+<p>其实创业者，唯一唯一的资产是什么？就是那百分之百的股份而已。</p>
+</blockquote>
+<hr>
+<p>我发现，当没有心思在阅读商业书籍时候，随机刷到的大佬公开课还是很有收获的。因为现在自媒体的声音很杂，无论是有点名气的创业者、投资人，甚至是传声筒，都在宣扬自己的理念，“传授”自己的经验。与其研究这些质量参差不齐的内容，不如学习自己认可的商业大佬的理念，而且这些大佬的理念够我学很长时间——无论是大佬的人数，还是大佬的经验。</p>
+<p>另外，确实最好的在学习完后，在博客上记录自己的感悟、思考。虽然我知道以后肯定不会回看，但是还是值得记录。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>聊聊近况，准备参加深科创的面试</title>
+    <url>/2026/06/26/%E8%81%8A%E8%81%8A%E8%BF%91%E5%86%B5%EF%BC%8C%E5%87%86%E5%A4%87%E5%8F%82%E5%8A%A0%E6%B7%B1%E7%A7%91%E5%88%9B%E7%9A%84%E9%9D%A2%E8%AF%95/</url>
+    <content><![CDATA[<p>本来想着昨晚写这篇博客，但是推到了今晚。先说说让我下决心动手的原因：在YouTube看【脑洞乌托邦】关于段永平和孙宇晨（期间提到李笑来），他们的故事让我意识到将自己的想法记录下来的重要性。</p>
+<p>一个人，要怎么才能在商业金融领域脱颖而出？是资金还是技术？都不是，我认为是经历。这就像是战争中打仗一样，你的功勋比身出武门或者纸上谈兵更有价值。所以就我个人而言，AI技术的提升对我的帮助有限，我能在空闲时刻去玩玩，但是精力还是得放在别的地方。那么我更多的精力和时间该放到哪里呢？——放到对商业的分析上，然后利用其信息实实在在的创业，一次次的创业。</p>
+<p>我决定创业至今不到一年，我已经有点成长了，但是还不至于让我满意。我希望30岁前登上福布斯青年富豪榜——这是突然在我脑中冒出来的，但是我觉得可以朝着这个目标试试。</p>
+<p>我知道AI很火，无论是开发、内容创作都正在起飞。但由于我自身是自媒体起家，所以我还是打算先从内容创作出发，进行创业。具体做什么，目标是什么呢？将自媒体不仅做到收支平衡，还要做到超过正常工资，最终是靠它实现成为百万富翁。</p>
+<hr>
+<p>这几天怎么了呢？参加了全球游戏IP大会，参加了深科创面试，朋友圈里一堆人正在创业，而且已经很牛逼了——但是我认为自己最好别受到他们进度的影响，专心做自己领域，做到优秀。</p>
+<p>最重要的一点，要多写博客记录自己的创业过程。这是一种整理思绪的好方法。</p>
+<p>关于状态，还是认可之前自己的想法：要确保生活舒适，对自我的高认可度、自信。创业，其实是和自己进行拉扯，最终是要跟自己和解。</p>
+<hr>
+<p>INFP的创业者的毛病，就是容易陷入某种场域、状态之中，忘记主线。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>看末日短剧有感</title>
+    <url>/2026/09/13/%E7%9C%8B%E6%9C%AB%E6%97%A5%E7%9F%AD%E5%89%A7%E6%9C%89%E6%84%9F/</url>
+    <content><![CDATA[<p>我感觉，可以将任何能引发我思考的东西都记录下来。不管以后有没有用，写下来总归是好的。这部短剧是红果上的，叫《天灾末世，她屯满物资后所向披靡》，名字很普通，感觉跟其它末日短剧差不多，但五百多集的体量，还是比较震撼的。我早上10点开始看，差不多下午4点才看完。挺爽的。这部剧除了爽之外，其实对我目前的生活判断来说很有帮助，待会儿我会把感悟记录下来。</p>
+<hr>
+<blockquote>
+<p>末日短剧，活着有两个方向，一种是偏安一隅，种田苟到末日结束；一种是扩大基地，成为一方诸侯，主动恢复秩序。</p>
+</blockquote>
+<h2 id="1-1-偏安一隅型（末日）"><a href="#1-1-偏安一隅型（末日）" class="headerlink" title="1.1 偏安一隅型（末日）"></a>1.1 偏安一隅型（末日）</h2><p>先说说偏安一隅型的。这类的短剧我也刷到过不少，剧情都挺不错的，但在这里我不讨论人文这一套，而是就生存、物资类进行现实讨论。这种类型又可以分为两类：1.靠系统活着；2.靠大笔资金（无论从何而来），前期屯了大量物资而活。首先，系统也就是开挂了，无论是靠着签到，还是用积分发展特长，说白了就是资源配置，把资源集中发展某项能力，撑过末日一次又一次的冲击。前期屯物资，也就是不为生存发愁，那么能聊的只有剧情了，大概率是各种人文向的，要么揭露人性，要么看别人过苦日子纯自己爽。</p>
+]]></content>
+      <categories>
+        <category>读/观后感</category>
+      </categories>
+      <tags>
+        <tag>深圳</tag>
+        <tag>观后感</tag>
+        <tag>短剧</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>虽然作息不规律，但是番茄小说开始有收益了</title>
+    <url>/2026/07/26/%E8%99%BD%E7%84%B6%E4%BD%9C%E6%81%AF%E4%B8%8D%E8%A7%84%E5%BE%8B%EF%BC%8C%E4%BD%86%E6%98%AF%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4%E5%BC%80%E5%A7%8B%E6%9C%89%E6%94%B6%E7%9B%8A%E4%BA%86/</url>
+    <content><![CDATA[<p>今天是怎么个事儿呢。我打开番茄作家助手app，看到小说有两百多在读，收益0.5元。终于是在地理科普自媒体之外，找到了别的赚钱方法。但是我在workbuddy充的70元并没有回本。所以还要努力。第一部小说，计划50个章节，8月2号完结。之后就要投入下一部小说的AI创作了。</p>
+<hr>
+<h1 id="自媒体"><a href="#自媒体" class="headerlink" title="自媒体"></a>自媒体</h1><p>目前YouTube和微信视频号上传一样的内容，是关于卫星探索的，一个短视频10-20s，制作时长不到10分钟，每天上传3个视频，雷打不动。目前YouTube账号59关注，视频号21关注，是有每天增加一两个的，还不错。</p>
+<p>公众号则是每天更新一篇，我提供主题灵感和排版，主要内容由AI完成。已经准备了几十篇备用文章，足够我苟活一段时间了。每天阅读量5000+，收入10+，每日新增关注10+，当前粉丝量6000+。说真的，公众号而言，好的选题+标题+封面，就能有热度。</p>
+<p>博客很奇怪。我虽然只不过是定期将公众号的内容备份到博客，以及将过去的制图作品上传图库，但是我看到网站流量每天都有几十个，在Google Analytics 里，网站每天浏览量差不多30。虽然还没有开始盈利，但这算是潜在资产吧。</p>
+<hr>
+<h1 id="STARTUP"><a href="#STARTUP" class="headerlink" title="STARTUP"></a>STARTUP</h1><p>AS a startup，我的任务是开发产品。所以每天还需要对产品进行打磨。目前开发一个类似于hera.video的产品，但是聚焦在地理视频创作。我的理念很简单，“做我愿意用的产品”。哪怕没啥流量，我自己当作个人小工具也是不错的，毕竟它确实解决了我当下的痛点。</p>
+<hr>
+<h1 id="输入"><a href="#输入" class="headerlink" title="输入"></a>输入</h1><p>关于输入部分。阅读书籍、看商业资讯、英语视频练习听力，每天也就这些了。需要留意的是，不要浪费时间在刷无意义的视频上，没给我任何启发，净浪费时间。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>要多动脑子</title>
+    <url>/2026/09/01/%E8%A6%81%E5%A4%9A%E5%8A%A8%E8%84%91%E5%AD%90/</url>
+    <content><![CDATA[<p>昨天晚上，阅读《思考致富》，刷X、reddit、Quora，越来越觉得脑子是很重要的。但脑子重要不是靠积累的知识，而是靠愿景、靠欲望。</p>
+<p>虽然现在还没有这个习惯，但是我确实现在开始可以留更多时间去思考，也就是自己跟自己的脑子相处。然后脑子还能指导我的日常生活和行为规范。</p>
+<p>我确实需要抛弃现在某些不良的习惯。其中，漫无目的地刷视频真的很浪费时间，而且对我的生活、思想没有任何帮助，我需要将自己的时间放到更值得做的事情上，其中“思考”是很重要的一环。</p>
+<hr>
+<p>先瞎聊一些东西。说说赚钱，我觉得靠自媒体赚钱需要运气和时间，而我缺少时间，因此要实现财富自由最好的办法还是AI+互联网。关于信心，我是缺乏信心的，其中一点是我受到的教育是打压式教育，天然缺乏信心，而我知道唯一能提升信心的办法是自己对自己的认可。所以我还需要多夸夸自己。</p>
+<p>我觉得自己有点像阴沟里的老鼠，幻想住进上方的高楼大厦中，但每晚都被自己的长相、处境、能力所自我怀疑，蜷缩在下水道里不甘心又无能为力。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>解决焦虑的方法之一，是BeExcellentToYourself</title>
+    <url>/2026/06/02/%E8%A7%A3%E5%86%B3%E7%84%A6%E8%99%91%E7%9A%84%E6%96%B9%E6%B3%95%E4%B9%8B%E4%B8%80%EF%BC%8C%E6%98%AFBeExcellentToYourself/</url>
+    <content><![CDATA[<p>社会圈层的人认可你“优秀”，可能还是带着点认知偏差的评判，你自己有很大的操作空间让他人“认为你优秀”。那么什么样的优秀才是真的优秀呢？其实，所谓优秀，就是基于社会规则下的达成某种成就的优秀。就像是通过某个很难的考试，拿到一个很有含金量的奖项，考上一所很牛逼的大学….但认识自己并没有这样的天赋，所以会有社交焦虑，如何解决呢？</p>
+<hr>
+<p>昨天和一个小伙伴吃饭，然后去爵士酒吧聊天。聊天多集中在创业相关的话题，然后是闲聊。从晚上8点碰面，到凌晨结束，各自打车离开。谈不上多开心，话题也并没有多有趣，但是这种生活状态让我不禁思考怎么样的人生才算是有趣。当晚算有趣吗？并不算。但也是重新唤起了对赚钱的迫切愿望，就像当年去泰国乘坐豪华游轮时的feeling一样，I feel like I need to earn more money to afford this lifestyle。</p>
+<p>然后就是对伴侣的思考。我莫名的很自卑，在此先按下不表吧。我自认为，不应该在这段时间内找对象，让她来跟着我受苦。</p>
+<p>很奇怪的感受。在参加很多活动后，我会有想多曝光、多混脸熟的想法。但今晚过后，我反倒开始认为我该沉下心来，去提升自己某方面的能力， 而不是频繁的追逐曝光。我能剖析这种转变，大概率是一种回避、逃避心理，一种自我保护，在没有全副武装、身穿铠甲的情况下，我不愿只身前往“战场”。现在是6月初，我对本月的期望是，潜心修炼。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>要勤动脑筋，要1天做3天的活儿</title>
+    <url>/2026/07/14/%E8%A6%81%E5%8B%A4%E5%8A%A8%E8%84%91%E7%AD%8B%EF%BC%8C%E8%A6%811%E5%A4%A9%E5%81%9A3%E5%A4%A9%E7%9A%84%E6%B4%BB%E5%84%BF/</url>
+    <content><![CDATA[<p>如果我真要安排自己的生活，其实可以安排得很满，因为我有的是想法去实现。输入部分，阅读、英语博客访谈等可以占我每天生活的3小时；输出部分，番茄小说撰写、公众号日更、视频制作尝试、网站or小程序产品开发，以及思考和博客记录，这些能占6-8个小时。</p>
+<p>创业，就是将4年的工作量压缩成1年，达到1年赚4年钱的效果。所以我要避免懈怠，要不辞劳苦，要做完一个项目接着下一个项目。我要有对未来清晰的规划。</p>
+<p>玩金钱游戏，那么我需要了解规则，熟悉评分体系，然后得分，最终夺冠。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>记录TRAE比赛前，我的想法</title>
+    <url>/2026/06/24/%E8%AE%B0%E5%BD%95TRAE%E6%AF%94%E8%B5%9B%E5%89%8D%EF%BC%8C%E6%88%91%E7%9A%84%E6%83%B3%E6%B3%95/</url>
+    <content><![CDATA[<p>算下来，已经有一周时间没有写博客了。凌晨1点醒来，开始准备用TRAE solo模式进行 AI诗词 网站的开发。Aris给我发来一个链接<a href="https://www.youtube.com/watch?v=x2VHFgyawPE&t=3537s">Inside the Mind of Anthropic CEO Dario Amodei | The Circuit | Extended Interview</a>，我听着耳熟，原来在小宇宙播客里听过这个。</p>
+<p>我打开平板的网易云音乐，点击随机播放，然后坐到电脑前。恍惚间，我找回了那种对生活认真享受的感觉，就是能沉浸在音乐之中，沉浸在舒适的环境之中，在这种状态下，我能毫无怨言地阅读、感受生活、放空、学习、内容创作。</p>
+<p>TRAE后台自己开发着，我呢在YouTube刷了几个视频，刷到李笑来关于学习英语的，我目前状态下的想法就是，如果是此前那段时间我并不会太心甘情愿投入精力学习，而换成当下的我（对生活感受敏锐，享受片刻当下的自己）则更愿意投资自己的未来。</p>
+<p>享受生活，能更爱自己，也就能更加珍惜时间，会用更多的精力去安排时间，学习成长。所以，不该埋头苦干，降低生活质量。而该在确保生活品质及其心理健康的前提下，创造未来。</p>
+<hr>
+<p>学习英语，还是得跟潜意识作斗争。从“我要学习英语”——&gt;“ I’m a person who thinks in English , because … ”.  其中用到了吸引力法则，先给自己定调，然后给一个理由，甚至什么理由都不重要，要紧的是“ 因为 …”这个词。最后，给一个情绪标签。总结下来：</p>
+<blockquote>
+<ol>
+<li>who you are</li>
+<li>reason ( selftalk )</li>
+<li>emotion</li>
+</ol>
+</blockquote>
+<p>而且，需要用非母语说出来，不能仅停留在默念。每天学习三小时，仅需要六个月，大概500个小时即可渐入佳境。怎么学呢？朗读即可。</p>
+<p>所以，我找了Dankoe的最新一期文章来朗读<a href="https://letters.thedankoe.com/p/how-to-survive-ai-mass-replacement">How to survive AI mass replacement (and escape wage slavery)</a>。一共朗读了45min，发现才读到一半，无所谓了，先放放，毕竟能读45min也挺难得的。</p>
+<hr>
+<p>我顺带，读完了李笑来《人人都能用英语》第一章。有点收获，窗外天开始泛白，今天就先到这儿吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>说说之后的打算</title>
+    <url>/2026/06/17/%E8%AF%B4%E8%AF%B4%E4%B9%8B%E5%90%8E%E7%9A%84%E6%89%93%E7%AE%97/</url>
+    <content><![CDATA[<p>参加完AI影视实训营，我可选择的方向又多了一个。因为最近我看到有两个比赛：抖音AI影视创作大赛 &amp; TRAE创作者大赛。这两个不同方向的比赛我都打算参加。</p>
+<p>先说说这段时间经历的事儿。不得不说，无论参加什么活动，我上一周的生活跟Jennie绑定得有点多，她几乎每天晚上打电话几个小时跟我聊她的idea，让我帮她梳理。当然我很乐意帮上忙，但确实她占据了我的太多时间，有时候聊到凌晨，线下的话也能聊到地铁快关门，然后我匆匆忙忙从南山回龙岗出租屋。</p>
+<p>关于我自己呢，我开始回归创作日常。首先是vibe coding的开发，我从GitHub开源也好，从其它活动的启发也好，我要慢慢丰富我的网站；其次是AI影视创作，既然我知道了整个创作流程，接下来就是熟悉各个节点，然后将自己的才能倾注到艺术创作之中。此外，我可能还会整理摄影作品投稿摄影比赛，以及投入精力到TEDxShenzhen的沙龙。焦虑的点，是迟迟没有摸透商业规则和逻辑，没有让自己实现正向现金流。SO，目前我的方法很简单，让自己聪明的脑子去思考上面这段话的所有东西，思考创作、思考赚钱、思考生活。—— 我要让脑子活起来。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读了一篇开发应用月入2.5w美元的文章</title>
+    <url>/2026/08/03/%E8%AF%BB%E4%BA%86%E4%B8%80%E7%AF%87%E5%BC%80%E5%8F%91%E5%BA%94%E7%94%A8%E6%9C%88%E5%85%A52-5w%E7%BE%8E%E5%85%83%E7%9A%84%E6%96%87%E7%AB%A0/</url>
+    <content><![CDATA[<p>读了一篇公众号文章，里面的例子我在其它文章中也看到过很多。抓住用户痛点方面——其实自己遇到的问题，也会有无数人都遇到；开发产品方面——解决问题的产品这么多，你要做到一些差异化；宣发方面——这是最主要的：</p>
+<blockquote>
+<p>“把那条有效内容重做50次，换一点点变化；一直加码，直到它不再有效。”</p>
+</blockquote>
+<p>这篇文章我其实看了好几遍，但是没啥收获。然后分享给其它朋友，我又看了一遍，终于看到之前忽略但是非常重要的地方——宣传。没错，我现在有产品了，但是用户寥寥。我以为是产品不行，但可能缺少的只是反复宣发。而宣发刚好撞到我的枪口上了。</p>
+<p>我现在开发产品，只需要保证确实是在解决问题，然后将产品做到及格，然后就可以宣发了。这样才是商业闭环。我之前一直停留在开发结束，就将产品放一边了，空让自己看着极少的数据怀疑人生。</p>
+]]></content>
+      <categories>
+        <category>阅读文章</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>阅读</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>论行动力这一块</title>
+    <url>/2026/06/05/%E8%AE%BA%E8%A1%8C%E5%8A%A8%E5%8A%9B%E8%BF%99%E4%B8%80%E5%9D%97/</url>
+    <content><![CDATA[<p>首先，当天晚上我差点冲动买一台MacBook Pro M1，将近3000块钱。我购买的理由是为了方便照片传输和视频剪辑，以及AI影视创作，但仔细想想，剪辑and视频创作，我目前的WIN笔记本也能做到，方便传输的话我买一个读卡器就可以了。所以，并不算刚需。</p>
+<p>然后，我开始思考关于行动力这块的事情。Jenny 发给我2个视频，一个是Gemini的手势控制光粒子的效果，一个是都认识的小伙伴去杭州阿里中心参加演讲关于智能眼镜的。让我不禁思考，首先手势控制我老早就想做而且有能力做，但是拖延症和逃避心理让我迟迟不行动（可视化大屏显示也一样）；其次，共友可能是E人，所以乐于展现自我（因为有个人账号进行科技相关的分享），而我为了创业也应该去培养路演的能力以及科技分享的习惯，but现在我却做着对改善当下没啥用的习惯：阅读不紧急的书籍。</p>
+<p>所以，现在让我着重培养的习惯，我会选择训练自我驱动力。我要更积极的PUSH自我前进，将时间和注意力花在刀刃上，即更积极的心态去面对困难和问题，并积极寻找解决方法、执行。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>身边的小伙伴原来是资产过亿的大佬，如何平衡心态？</title>
+    <url>/2026/05/07/%E8%BA%AB%E8%BE%B9%E7%9A%84%E5%B0%8F%E4%BC%99%E4%BC%B4%E5%8E%9F%E6%9D%A5%E6%98%AF%E8%B5%84%E4%BA%A7%E8%BF%87%E4%BA%BF%E7%9A%84%E5%A4%A7%E4%BD%AC%EF%BC%8C%E5%A6%82%E4%BD%95%E5%B9%B3%E8%A1%A1%E5%BF%83%E6%80%81%EF%BC%9F/</url>
+    <content><![CDATA[<p>我原以为这是一场普通的朋友聚餐，但想不到她家里资产过亿，未来梦想是当投资人。</p>
+<hr>
+<p>昨天，约一个黑客松小伙伴Jenny吃饭，聊摄影内容，但聊着聊着发现她家里很多钱，而她想去斯坦福大学读MBA，然后从事投资生意。期间也聊到了别的投资人，知道不少小道消息。</p>
+<p>对于我个人，知道这些信息当然是好的。但无形中也给我很大的压力，因为意识到身边的小伙伴都这么牛逼，让我有种想赶紧上牌桌，但奈何自身能力不足，所以有种好高骛远，但眼高手低的感觉。AttraX黑客松后，很多人都有戒断反应，我也是，但我没弄明白是什么因素导致我脑子很乱。</p>
+<p>我自认为，目前我所能做也该做的，是沉下来去提升自我。我是想提早上牌桌，但是很明显我并不能像其他小伙伴一样做到，焦虑无济于事，倒不如回到最初那种闷声干大事的状态。关关难过关关过，目前我的困难是实现收支平衡，我需要解决的只是这个问题（重要且紧急），剩下的精力放在重要不紧急的事情上——这才是我该调整好的方向。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>跟朋友吃串串香的一天周六</title>
+    <url>/2026/04/18/%E8%B7%9F%E6%9C%8B%E5%8F%8B%E5%90%83%E4%B8%B2%E4%B8%B2%E9%A6%99%E7%9A%84%E4%B8%80%E5%A4%A9%E5%91%A8%E5%85%AD/</url>
+    <content><![CDATA[<p>在实现了一个小目标之后，我陷入了很长一段时间的不作为。我似乎丧失了新的动机，去学习、去奋斗、去成长。一觉睡到下午一点，朋友打电话过来，问我想不想一块吃个饭，我说好。下午两点，他来到了我在深圳的出租屋。然后在还没确定去哪个地方的时候，搭上了前往坪地六联的3号地铁。</p>
+<hr>
+<p>在下错站后，我们又多走一个站，到附近的串串香吃饭。期间聊他的新工作，聊我对未来的想法和打算。吃完后，本来想去别的地方逛逛，但是朋友昨晚没睡好，所以让他先回家，我也回出租屋接着琢磨自己的未来。</p>
+<p>现在是什么个情况呢？就是什么也不想干，刷手机短视频也不想。但还好我提前想好后路——当我丧失动力时，坚持完成每天的计划：</p>
+<blockquote>
+<ol>
+<li>阅读看不下去的书一个章节；</li>
+<li>刷PTE题目；</li>
+<li>做20个俯卧撑；</li>
+</ol>
+</blockquote>
+<p>因为我还是相信杠杆的力量，即我每天不易察觉的进步，能对我的未来产生很大的影响。</p>
+<p>我感觉自己的情绪是呈现周期性变化的，现在恰好处在低迷期。应对低迷期的自己，除了坚持每天做对的事之外，我还应该想一些别的方法。但不得不承认现在我的做法很差劲：我下载有意思的综艺《新世界：虚拟货币战争》，玩各种商业游戏。虽然这两个方法都是和商业相关，但是我不太确定能对我产生多大的帮助。</p>
+<hr>
+<p>另外，广西一个女性朋友最近去北海旅游，她在群里发的照片也是让我心烦意乱。我想放松，但是我不能，因为我要尽快“三十而立”。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>重心从开发转移至琢磨市场和机会</title>
+    <url>/2026/08/27/%E9%87%8D%E5%BF%83%E4%BB%8E%E5%BC%80%E5%8F%91%E8%BD%AC%E7%A7%BB%E8%87%B3%E7%90%A2%E7%A3%A8%E5%B8%82%E5%9C%BA%E5%92%8C%E6%9C%BA%E4%BC%9A/</url>
+    <content><![CDATA[<p>如果不知道用户喜欢什么，单纯开发自己觉得有用的东西只能是浪费时间。我刷公众号已经有些麻木了，感觉公众号的各种商业案例有些审美疲劳了，对我启发有限。然后我尝试转移到X、reddit、Quora上，既能练习英语，又能获取别的识别商机的方法。我发现那些赚到钱的大都有很明确的赚钱方法论。其实还是和上一篇文章内容类似，就是找到正确的方案，然后投入精力去执行。</p>
+<p>我就该多尝试各种方法去启发灵感。改变日常行为，是因为当前的行为并没有给我带来实质的帮助，所以我该培养对我更有用的习惯——多尝试，然后回顾、评估效果，有效的保留，无效的剔除。</p>
+<p>健身，我觉得很有必要。自信很有必要。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>谈谈女人缘与提升自我</title>
+    <url>/2026/05/08/%E8%B0%88%E8%B0%88%E5%A5%B3%E4%BA%BA%E7%BC%98%E4%B8%8E%E6%8F%90%E5%8D%87%E8%87%AA%E6%88%91/</url>
+    <content><![CDATA[<p>我秉承着这么一个交友观：朋友不限定男女。所以我会去交聊得来的小伙伴，而不是根据性别来进行评判。因此，在深圳交到了不少优秀的小伙伴朋友，有来自TEDxShenzhen的，也有来自于黑客松比赛以及一些其它活动的。</p>
+<hr>
+<p>但我能看到一个较为明显的现象，参加活动期间、以及活动结束后，异性小伙伴会很乐意接着在微信上跟我瞎聊天。我知道自己不是那种建模脸，只能推测她们之所以乐意跟我聊天，或者约线下逛街、吃饭，是因为我是一个很好的倾听者。</p>
+<p>还有一些我环球旅居期间认识的小伙伴，也会在有困惑时找我聊天，有些是选择微信语音通话，有些是选择一问一答。给我的一致反馈就是，很高兴我解决了她们的问题，至于什么问题呢？我觉得自己提供的仅仅是情绪价值。这种算是天赋还是后天养成的呢？我倾向于后天养成说。</p>
+<p>在外人看来，我是一个闷声干大事的人。每过一段时间，我总能做出一些让大伙惊讶、佩服的事情。而我知道自己其实只是追随内心的想法，一步步提升自我——我甚至不知道未来究竟如何。其实就是走一步看一步，随之而来的是养成了一种奇怪的性格：对很多事情都是无所谓的状态，得失心没这么重了。SBTI测试，我的结果是OJBK，很莫名其妙，但想想也正常，经历过几次大的冲击之后，我确实看开了很多。</p>
+<p>黑客松之后，确实有戒断反应，而且我对自己此前的计划开始进行推倒重建。但重建的这个过程很漫长，我把这段时间称之为“沉沦期”，每天不知道干什么，对社会似乎没产生贡献，自我认同低。但也恰恰是这段时间，身边多了几个聊得来的小伙伴，能约去香港体验apple vision pro，能约去线下吃饭，能在微信聊对方的童年记忆，能聊BCI科技的预测——焦虑，但是还算幸运。</p>
+<hr>
+<p>在上一篇博客文章中我有提过，我需要沉下来提升自己。在经过这两天的自我暗示，我开始慢慢丢掉脑子里那些杂乱的念头，能专注于思考当下以及更远的事情。主要是心态回归平和，能正常进行阅读、学习、实践，我的脑子在飞速进化。我当然想早点上牌桌，但是我也知道能力不足，所以先好好沉寂一段时间吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>重新调整每日时间安排</title>
+    <url>/2026/09/29/%E9%87%8D%E6%96%B0%E8%B0%83%E6%95%B4%E6%AF%8F%E6%97%A5%E6%97%B6%E9%97%B4%E5%AE%89%E6%8E%92/</url>
+    <content><![CDATA[<p>看完彼得蒂尔的一些视频，我开始思考财富自由之后的生活。即财富自由只是为了实现真正理想的起步，我的脑子要提前为那个时候铺路，也就是说，我除了要进行商业思维的训练，还要大量吸收人类、社会的知识，去评估、去判断未来人类文明的走向。</p>
+<p>所以，我的时间、精力应该放到更值得投入的地方。而此前那些纯奶头乐的短期享受，例如刷短视频、看短剧、追搞笑综艺等，可以抛弃了。我要观察自己的情绪、状态：当无聊时，可以寻找“正确”且对自己成长有帮助的事；当没动力时，通过看传记来给自己打鸡血…总之，我要重新调整每日时间分配。</p>
+<p>虽然现在我在为交不起房租发愁，但是我不能因此而放弃对人类文明的思考。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>通过看线上访谈了解一个行业之GeoAI</title>
+    <url>/2026/06/03/%E9%80%9A%E8%BF%87%E7%9C%8B%E7%BA%BF%E4%B8%8A%E8%AE%BF%E8%B0%88%E4%BA%86%E8%A7%A3%E4%B8%80%E4%B8%AA%E8%A1%8C%E4%B8%9A%E4%B9%8BGeoAI/</url>
+    <content><![CDATA[<p>开始记录点实操性的东西了。刷到GISphere.info的小红书，看到了挺优质的访谈内容，因此打算今天将这个账号的所有视频都过一遍。由于我对长期计划比较缺乏动力，因此只能是对当天的计划增加难度和量，使其达到心流的边界，即不太舒适又恰好能接受的范围。保证对行业认知的提升。下方是对应的网站。</p>
+<p><img src="https://blogphoto.planetgis.cn/PicGo/2026-06-03-image-20260603121032566.png" alt="GISphere"></p>
+<p>当天的计划：看完对应小红书的内容，然后浏览网站内容，做一些笔记，最后个人预测一下未来的GIS发展情况，以及判断个人在这个行业的定位，能否入局。说说自己的想法。（这些内容大概率会同步在这篇博客上）</p>
+<hr>
+<p>好的，在尝试进行观看大量GeoAi的视频后，发现自己并不能做到一整天都浸淫在其中。所以我尝试观看YC的圆桌会谈，将脑子从技术转向商业思考。忽然间，我意识到，我可以在诞生行动的想法后，立马进行尝试，然后根据反馈（主观客观皆可），通过写博客来进行记录、评估并调整下一步行动，争取做到搞笑吸收、成长。</p>
+<p>目前针对YC线上圆桌以及课程，我觉得可以直接去YouTube观看原版英文视频，因为这个领域的单词就这么些，看得多了就一劳永逸，不用再通过翻译来进行学习。而GeoAI领域，我采取的将会是零散吸收的方式，期间会参杂着对其它领域的学习，就像SamAltman在创立openai也不耽误他对能源、BCI、生物方向的关注。所以我学习的方向，可以扩展到各个科技领域。</p>
+<p>而输出层面，我这方面是比较欠缺的。而且是亟需做出改变的，我希望能在本周得到改善，至少能将每日输出变为日常。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>金钱是最好的医美，无论男女</title>
+    <url>/2026/05/16/%E9%87%91%E9%92%B1%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E5%8C%BB%E7%BE%8E%EF%BC%8C%E6%97%A0%E8%AE%BA%E7%94%B7%E5%A5%B3/</url>
+    <content><![CDATA[<p>没人愿意反驳这句话。用几年奋斗换未来几十年的功成名就，我是乐意的，所以，我要努力提升自我。</p>
+<hr>
+<p>我自诩行动力强，但是架不住拖延症和自卑心理的轮番攻击。本来很简单的学习路径，被我认错为对世界的叫板，是对个人人性的违背，哎。</p>
+<p>多做少思考吧。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>这是调整过来了吗？我开始接受当下了</title>
+    <url>/2026/05/15/%E8%BF%99%E6%98%AF%E8%B0%83%E6%95%B4%E8%BF%87%E6%9D%A5%E4%BA%86%E5%90%97%EF%BC%9F%E6%88%91%E5%BC%80%E5%A7%8B%E6%8E%A5%E5%8F%97%E5%BD%93%E4%B8%8B%E4%BA%86/</url>
+    <content><![CDATA[<p>前两天，去看了国际电池展会、机器人AI展会。要说有什么收获，就是对电池领域的供应链有了更深的认知，以及对AI机器人的未来发展有了更清晰的展望。PS：提升了个人参加各种比赛的信心，例如AI影视、摄影比赛等。</p>
+<hr>
+<p>和前面这十几天的自己相比，我开始慢慢缓和过来了。也就是说，我重新开始心平气和的接受给自己的新安排了。终究是，要想成长，就要沉得住气，承受得了孤独，厚积薄发。我都在龙岗出租屋这个小地方沉寂好几个月了，不差再来几个月。</p>
+<p>人呐，还是不能强迫自己做抗拒的事儿。任何安排最好是迎合着状态来，至于有一些所谓突破、所谓打破舒适圈、被拖延症污名化的好习惯，不能混为一谈。理性，是创业必须要有的品质。</p>
+<p>另外，理性创业，但是日常生活还是不能缺少艺术。不是装，而是我发掘INFP确实需要艺术来感受世界，去启发心灵。</p>
+<p>所以，我接下来什么安排呢？</p>
+<blockquote>
+<p>线下活动：正常参加，看到感兴趣的就去；</p>
+<p>线上课程：需要安排时间学习，最好别懈怠；</p>
+<p>阅读：恢复过去的习惯，每天阅读3h+；</p>
+<p>锻炼：最好规范化，每天固定一套锻炼方法；</p>
+<p>英语：这是我感觉重要不紧急的事，我希望是用一套规则让自己每天执行；</p>
+</blockquote>
+<p>我问问openclaw，让它给我一个切实可行的方案。最后，警惕低迷期时养成的不良习惯，当下是<strong>漫无目的的刷B站</strong>，所以接下来的日子里，我不能再刷B站了。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>陷入一种无力的struggle的状态</title>
+    <url>/2026/10/08/%E9%99%B7%E5%85%A5%E4%B8%80%E7%A7%8D%E6%97%A0%E5%8A%9B%E7%9A%84struggle%E7%9A%84%E7%8A%B6%E6%80%81/</url>
+    <content><![CDATA[<p>是因为没有正反馈吗？我现在虽然在每天更新网站内容，但是那种无力感，让我感觉前途一片渺茫。我没能从所谓“工作”中找到信心，反而只剩下自我怀疑。</p>
+<p>我有考虑过破局之道，但是没找到。这几天的一个进展，就是我终于开始习惯于刷reddit了，但看的是自动翻译后的内容。没办法，语言受限，纯英语我刷帖的进度太慢，吸收缓慢，因此并不太想刷。但是，先看翻译的内容，将刷reedit的习惯养成后，再回到英语原帖我觉得也能接受了。</p>
+<p>我现在每天就是，上传【资料下载】页面，然后新增【互动地图】页面。目前在GADM系列，打算将全球各个国家的shp数据都上传了，顺便将它们的互动地图也做出来。也就是说每天新增6个页面，差不多刚好把每天workbuddy的积分花完。</p>
+<p>另外，TEDxShenzhen的工作，虽然简单，但是让我感觉是一种剥削。同样没有任何正反馈，我从中感觉不到自己的价值，只有工具人的机械感。</p>
+]]></content>
+      <categories>
+        <category>思考</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+        <tag>思考</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我要开始找兼职了</title>
+    <url>/2026/12/19/%E6%88%91%E8%A6%81%E5%BC%80%E5%A7%8B%E6%89%BE%E5%85%BC%E8%81%8C%E4%BA%86/</url>
+    <content><![CDATA[<p>在经历了从龙岗区搬到光明区，房租从1500降到1000之后，生成成本算是下降了不少。但是还是有点难以cover生活成本。说白了，之前公众号还能每天收入30+，一个月900+，但是现在不知为什么收益断崖式下跌，我只能是把精力放到了别的地方，例如视频号、百家号和网站上。但这几个项目由于刚起步，收入说白了也就十几块，所以根本就是杯水车薪。</p>
+<p>另外，我分期买了一台MacBook Air M1 丐版的笔记本电脑，花了2100元，分期六个月。所以我还需要每个月多交330+。哪怕周周每个月给我500元，也是不够cover生成成本的。</p>
+<p>所以，拖了这么久，我还是需要面对找兼职这个问题。我意识到自己一直很逃避这件事。拖延症这个东西，很难琢磨。</p>
+<p>另外，我觉得需要重启这个博客文章的记录了。在经历了一段时间不记录的日子，我渐渐感觉到似乎失去了冷静反思的能力，虽然我依旧有面对短期事件的判断能力，但是面对长远的规划，就有点力不从心了。我需要文字来纠正我、指引我方向。而X平台，带着对外的表演属性，而我面对这种表演很难真正思考深入的问题。而我还是需要一个平台来承接和记录我的所思所想，因此博客就成了一个很好的方式。</p>
+<p>我甚至有点后悔，前面几个月经历的这么多事情，我竟然没有将当时的所思所想记录下来，这是一种损失。我希望之后，能多多记录自己的想法吧，毕竟人生中，创业的心得，能够记录下来也是很珍贵的。</p>
+]]></content>
+      <categories>
+        <category>创业</category>
+      </categories>
+      <tags>
+        <tag>创业</tag>
+        <tag>深圳</tag>
+      </tags>
+  </entry>
+</search>
